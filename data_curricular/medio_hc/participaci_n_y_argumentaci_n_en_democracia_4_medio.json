@@ -1,0 +1,72 @@
+{
+  "curso": "4° Medio",
+  "asignatura": "Participación y argumentación en democracia",
+  "unidades": [
+    {
+      "numero": 1,
+      "nombre": "Argumentación en distintos ámbitos de participación social",
+      "oa": [
+        {
+          "codigo": "OA 3",
+          "descripcion": "Evaluar diversas formas en que se legitima el conocimiento en los discursos (investigación científica, autoridad, experiencia personal, entre otras), a partir del análisis crítico de sus modos de generación y su pertinencia al ámbito de participación y a la comunidad discursiva."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "La argumentación situada críticamente",
+      "oa": [
+        {
+          "codigo": "OA 6",
+          "descripcion": "Evaluar críticamente argumentaciones surgidas en distintos ámbitos de la sociedad, enfocándose en los alcances que tienen en la comunidad, su pertinencia al tema analizado y al propósito perseguido, la legitimidad de las evidencias proporcionadas y las relaciones lógicas establecidas."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Elaborar argumentos basándose en evidencias o información pública legitimada pertinentes al tema o problema analizado."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "Discusión razonada y rigurosa",
+      "oa": [
+        {
+          "codigo": "OA 2",
+          "descripcion": "Dialogar argumentativamente, privilegiando el componente racional de la argumentación, estableciendo relaciones lógicas y extrayendo conclusiones razonadas."
+        },
+        {
+          "codigo": "OA 1",
+          "descripcion": "Construir colectivamente conclusiones, soluciones, preguntas, hipótesis o acuerdos que surjan de discusiones argumentadas y razonadas, en torno a temas controversiales de la vida y la sociedad actual."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nombre": "Construcción de un discurso sobre una controversia",
+      "oa": [
+        {
+          "codigo": "OA 7",
+          "descripcion": "Construir una postura personal sobre diversos temas controversiales y problemáticas de la sociedad, a partir de sus investigaciones y de la evaluación y confrontación de argumentaciones y evidencias en torno a estos. Formación Diferenciada Humanístico-Científica Panorama anual"
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Elaborar argumentos basándose en evidencias o información pública legitimada pertinentes al tema o problema analizado."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
+    }
+  ],
+  "fuente_marco": "Bases Curriculares y Programas de Estudio 3°-4° Medio, MINEDUC (D.S. N° 12/2019), texto oficial curriculumnacional.cl.",
+  "estado_curricular": "COMPLETO — texto oficial MINEDUC, transcrito de curriculumnacional.cl."
+}
