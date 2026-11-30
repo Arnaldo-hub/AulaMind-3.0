@@ -1,0 +1,45 @@
+{
+  "curso": "4° Medio TP",
+  "asignatura": "Electricidad",
+  "unidades": [
+    {
+      "nombre": "Perfil de egreso",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Leer y utilizar especificaciones técnicas, planos, diagramas y proyectos de instalación eléctricos."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Dibujar circuitos eléctricos con software de CAD en planos de plantas libres, aplicando la normativa eléctrica vigente."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Ejecutar instalaciones de alumbrado en baja tensión con un máximo de 10 kW de potencia instalada total, sin alimentadores, aplicando la normativa eléctrica vigente, de acuerdo a los planos, a la memoria de cálculo y a los presupuestos con cubicación de materiales y mano de obra."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Ejecutar instalaciones de calefacción y fuerza motriz en baja tensión, con un máximo de 5 kW de potencia total instalada, sin alimentadores, aplicando la normativa eléctrica vigente, de acuerdo a los planos, a la memoria de cálculo y a los presupuestos con cubicación de materiales y mano de obra."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Cubicar materiales e insumos para instalaciones eléctricas de baja tensión, de acuerdo a los planos y a las especificaciones técnicas y aplicando los principios matemáticos que correspondan."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Mantener y reemplazar componentes, equipos y sistemas eléctricos monofásicos y trifásicos, utilizando las herramientas, los instrumentos y los insumos apropiados, considerando las pautas de mantenimiento, los procedimientos, las especificaciones técnicas, las recomendaciones de los fabricantes, la normativa y los estándares de seguridad."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Ejecutar sistemas de control, fuerza y protecciones eléctricas de máquinas, equipos e instalaciones eléctricas según los requerimientos del proyecto y las especificaciones del fabricante, respetando la normativa eléctrica y de control del medio ambiente vigente."
+        },
+        {
+          "codigo": "OA 8",
+          "descripcion": "Modificar programas y parámetros en equipos y sistemas eléctricos y electrónicos, utilizados en control de procesos, según los requerimientos operacionales del equipo o de la planta y la normativa eléctrica vigente."
+        }
+      ]
+    }
+  ],
+  "fuente_marco": "Bases Curriculares de Formación Diferenciada Técnico-Profesional, MINEDUC (perfil de egreso por especialidad).",
+  "estado_curricular": "COMPLETO — texto verificado legible; corresponde al perfil de egreso de la especialidad."
+}

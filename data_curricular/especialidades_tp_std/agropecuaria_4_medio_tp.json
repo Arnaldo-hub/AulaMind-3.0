@@ -1,0 +1,45 @@
+{
+  "curso": "4° Medio TP",
+  "asignatura": "Agropecuaria",
+  "unidades": [
+    {
+      "nombre": "Perfil de egreso",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Preparar el suelo para establecer distintos tipos de cultivos y praderas, utilizando técnicas, maquinaria, instrumental analítico, implementos e insumos apropiados, considerando sistemas de producción, condiciones del terreno y ecosistema, y resguardo y protección del recurso suelo."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Regar y drenar de acuerdo a los distintos sistemas de producción vegetal, utilizando técnicas de tipo gravitacional y equipos para el riego tecnificado, considerando los requerimientos de los cultivos, las condiciones climáticas y del terreno, el resguardo del recurso hídrico y la legislación correspondiente."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Aplicar técnicas de reproducción vegetal, de acuerdo a las características de las especies y los planes de producción."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Aplicar técnicas de alimentación y pesaje en planteles pecuarios con fines productivos, según la especie, el sistema y el destino de la producción."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Manejar y disponer los residuos del proceso productivo, considerando el cuidado del ambiente, de acuerdo a la legislación vigente."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Aplicar técnicas de sanidad vegetal y control de plagas, enfermedades y malezas a través de métodos preventivos y curativos, tanto químicos como orgánicos y biológicos, de acuerdo a las necesidades de los distintos cultivos, modalidades y destinos de la producción, cautelando la legislación sanitaria, ambiental y laboral vigente."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Registrar el manejo productivo y la producción del sistema en forma manual y digital, para el control de gestión de la producción agropecuaria, utilizando formatos establecidos en el sector."
+        },
+        {
+          "codigo": "OA 8",
+          "descripcion": "Utilizar sistemas de información remota e instrumental analítico para obtener y transmitir información necesaria para la agricultura de precisión, aplicable a los manejos productivos del predio."
+        }
+      ]
+    }
+  ],
+  "fuente_marco": "Bases Curriculares de Formación Diferenciada Técnico-Profesional, MINEDUC (perfil de egreso por especialidad).",
+  "estado_curricular": "COMPLETO — texto verificado legible; corresponde al perfil de egreso de la especialidad."
+}

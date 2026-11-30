@@ -1,0 +1,45 @@
+{
+  "curso": "4° Medio TP",
+  "asignatura": "Elaboración Industrial de Alimentos",
+  "unidades": [
+    {
+      "nombre": "Perfil de egreso",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Recepcionar, pesar, clasificar, almacenar y seleccionar materias primas, insumos y materiales abastecidos por proveedores, de acuerdo a sus características y naturaleza, utilizando eficientemente sistemas informáticos y manuales de inventarios."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Elaborar, conservar y envasar alimentos, aplicando los tratamientos y procedimientos de control de calidad que correspondan, utilizando los equipos pertinentes a los procesos de acuerdo con el producto a obtener."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Monitorear el estado de materias primas, insumos y productos intermedios y finales, apoyándose en análisis físico-químicos, microbiológicos y sensoriales básicos de los mismos, y aplicando técnicas y procedimientos de aseguramiento de calidad que permitan cumplir con los estándares de calidad e inocuidad establecidos, conforme a la normativa vigente."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Mantener las condiciones de higiene personal, de infraestructura, maquinaria y utensilios, de acuerdo a la normativa vigente."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Verificar el funcionamiento de máquinas, equipos, instrumentos y utensilios utilizados en la industria alimentaria, asegurando la continuidad del proceso de acuerdo a procedimientos establecidos."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Controlar y registrar variables de los procesos productivos de acuerdo a las características propias del producto y de acuerdo a la reglamentación vigente (BPM, POE, POES y HACCP1 )."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Rotular y etiquetar las materias primas, insumos, productos intermedios y finales, registrando el proceso, utilizando los envases y embalajes requeridos por la industria alimentaria y operando los equipos correspondientes."
+        },
+        {
+          "codigo": "OA 8",
+          "descripcion": "Manejar residuos sólidos, líquidos y gaseosos, aplicando procedimientos de prevención y de emergencia acordes a las disposiciones de la normativa de seguridad y medioambiental."
+        }
+      ]
+    }
+  ],
+  "fuente_marco": "Bases Curriculares de Formación Diferenciada Técnico-Profesional, MINEDUC (perfil de egreso por especialidad).",
+  "estado_curricular": "COMPLETO — texto verificado legible; corresponde al perfil de egreso de la especialidad."
+}

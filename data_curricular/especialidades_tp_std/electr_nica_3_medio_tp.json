@@ -1,0 +1,41 @@
+{
+  "curso": "3° Medio TP",
+  "asignatura": "Electrónica",
+  "unidades": [
+    {
+      "nombre": "Perfil de egreso",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Leer y utilizar información técnica consignada en manuales, planos, croquis, instrucciones y proyectos de instalación electrónicos, relevando los datos necesarios para desarrollar correctamente su trabajo."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Inspeccionar y diagnosticar fallas de funcionamiento en circuitos electrónicos, equipos y sistemas electrónicos industriales, con o sin control automático, con referencia a las especificaciones técnicas del fabricante."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Armar y ensamblar circuitos electrónicos básicos, analógicos y digitales, y repararlos cuando corresponda, de acuerdo a manuales de procedimiento."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Instalar y montar equipos y sistemas electrónicos industriales y otros, de acuerdo al diseño y características técnicas del proyecto, utilizando las herramientas e instrumentos adecuados, respetando la normativa eléctrica, ambiental y de seguridad."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Mantener preventiva y correctivamente equipos, sistemas, dispositivos y componentes electrónicos, utilizando instrumentos y materiales apropiados, de acuerdo a la normativa de seguridad, especificaciones técnicas y planes de mantenimiento."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Configurar el funcionamiento automático de sistemas y equipos electrónicos simples, tales como equipos de domótica, ascensores, portones eléctricos, riego automatizado, iluminación y otros, de acuerdo a los requerimientos del proyecto y las especificaciones técnicas del fabricante."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Modificar programas y parámetros, en equipos y sistemas eléctricos y electrónicos utilizados en control de procesos, según requerimientos operacionales del equipo o planta y la normativa eléctrica vigente."
+        }
+      ]
+    }
+  ],
+  "fuente_marco": "Bases Curriculares de Formación Diferenciada Técnico-Profesional, MINEDUC (perfil de egreso por especialidad).",
+  "estado_curricular": "COMPLETO — texto verificado legible; corresponde al perfil de egreso de la especialidad."
+}
