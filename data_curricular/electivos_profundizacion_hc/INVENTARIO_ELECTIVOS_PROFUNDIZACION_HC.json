@@ -4,9 +4,9 @@
   "areas": 7,
   "asignaturas": 27,
   "json": 54,
-  "asignaturas_con_contenido_cargado": 3,
-  "asignaturas_pendientes_carga_oficial": 24,
-  "advertencia": "Carpeta integral de reemplazo, pero NO curricularmente final: solo Lengua y Literatura contiene OA/unidades cargados. Las otras 24 asignaturas permanecen vacías para evitar inventar currículo.",
+  "asignaturas_con_contenido_cargado": 24,
+  "asignaturas_pendientes_carga_oficial": 3,
+  "advertencia": "Carga oficial completada en 24 asignaturas con los programas entregados. Artes visuales, audiovisuales y multimediales; Creación y composición musical; y Diseño y arquitectura permanecen pendientes por no contar con fuente en este lote.",
   "detalle": [
     {
       "area": "artes",
