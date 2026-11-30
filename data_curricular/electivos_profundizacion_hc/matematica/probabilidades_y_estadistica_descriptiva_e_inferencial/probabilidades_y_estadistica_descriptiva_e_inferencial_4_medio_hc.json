@@ -6,7 +6,47 @@
   "asignatura": "Probabilidades y estadística descriptiva e inferencial",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Argumentar y comunicar decisiones a partir del análisis crítico de información presente en histogramas, polígonos de frecuencia, frecuencia acumulada, diagramas de cajón y nube de puntos, incluyendo el uso de herramientas digitales."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Resolver problemas que involucren los conceptos de media muestral, desviación estándar, varianza, coeficiente de variación y correlación muestral entre dos variables, tanto de forma manuscrita como haciendo uso de herramientas tecnológicas digitales."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Modelar fenómenos o situaciones cotidianas del ámbito científico y del ámbito social, que requieran el cálculo de probabilidades y la aplicación de las distribuciones binomial y normal."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Argumentar inferencias acerca de parámetros (media y varianza) o características de una población, a partir de datos de una muestra aleatoria, bajo el supuesto de normalidad y aplicando procedimientos con base en intervalos de confianza o pruebas de hipótesis. Formación Diferenciada"
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Argumentar y comunicar decisiones a partir del análisis crítico de información presente en histogramas, polígonos de frecuencia, frecuencia acumulada, diagramas de cajón y nube de puntos, incluyendo el uso de herramientas digitales."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Resolver problemas que involucren los conceptos de media muestral, desviación estándar, varianza, coeficiente de variación y correlación muestral entre dos variables, tanto de forma manuscrita como haciendo uso de herramientas tecnológicas digitales."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Modelar fenómenos o situaciones cotidianas del ámbito científico y del ámbito social, que requieran el cálculo de probabilidades y la aplicación de las distribuciones binomial y normal."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Argumentar inferencias acerca de parámetros (media y varianza) o características de una población, a partir de datos de una muestra aleatoria, bajo el supuesto de normalidad y aplicando procedimientos con base en intervalos de confianza o pruebas de hipótesis. Formación Diferenciada"
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Probabilidad y Estadísticas Descriptiva e Inferencial 3° y 4° Medio.pdf"
 }

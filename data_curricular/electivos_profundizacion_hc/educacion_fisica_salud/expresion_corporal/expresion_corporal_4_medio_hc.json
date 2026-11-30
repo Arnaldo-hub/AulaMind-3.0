@@ -6,7 +6,47 @@
   "asignatura": "Expresión corporal",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Manifestar la expresión de su corporalidad, y la de otros, desde el conocimiento de sus posibilidades físicas, motrices y expresivas."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Descubrir un lenguaje corporal propio, a través del movimiento, utilizando la improvisación y la creación."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Utilizar las leyes del movimiento y las fuerzas externas como tiempo, espacio, peso, flujo y energía, para crear a través de su corporalidad, diferentes posibilidades de movimiento."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Manejar la conciencia de su propia corporalidad, a partir del desarrollo de la condición física y su eficiencia en la acción motriz."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Manifestar la expresión de su corporalidad, y la de otros, desde el conocimiento de sus posibilidades físicas, motrices y expresivas."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Descubrir un lenguaje corporal propio, a través del movimiento, utilizando la improvisación y la creación."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Utilizar las leyes del movimiento y las fuerzas externas como tiempo, espacio, peso, flujo y energía, para crear a través de su corporalidad, diferentes posibilidades de movimiento."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Manejar la conciencia de su propia corporalidad, a partir del desarrollo de la condición física y su eficiencia en la acción motriz."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Expresión Corporal y Danza 3° y 4° Medio.pdf"
 }

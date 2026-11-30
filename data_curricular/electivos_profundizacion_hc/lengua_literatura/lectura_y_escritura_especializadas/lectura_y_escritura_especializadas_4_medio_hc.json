@@ -8,43 +8,88 @@
   "cobertura_curricular": "3° y 4° medio HC",
   "oa": [
     {
-      "codigo": "LL-LEES-3y4-OAC-01",
+      "codigo": "OA 1",
       "descripcion": "Producir textos pertenecientes a diversos géneros discursivos académicos, en los cuales se gestione información recogida de distintas fuentes y se demuestre dominio especializado de un tema."
     },
     {
-      "codigo": "LL-LEES-3y4-OAC-02",
-      "descripcion": "Participar de manera activa en procesos colaborativos de producción de textos especializados -como autor, lector, revisor- al interior de una comunidad de \"pares especialistas\" que leen, escriben y aprenden sobre un tema en particular."
+      "codigo": "OA 2",
+      "descripcion": "Participar de manera activa en procesos colaborativos de producción de textos especializados —como autor, lector, revisor— al interior de una comunidad de “pares especialistas” que leen, escriben y aprenden sobre un tema en particular."
     },
     {
-      "codigo": "LL-LEES-3y4-OAC-03",
+      "codigo": "OA 3",
       "descripcion": "Utilizar diversas estrategias para registrar y procesar información obtenida en soportes impresos o digitales, en coherencia con el tema, los propósitos comunicativos y las convenciones discursivas de los textos que producirán."
     },
     {
-      "codigo": "LL-LEES-3y4-OAC-04",
+      "codigo": "OA 4",
       "descripcion": "Utilizar diversas estrategias para construir y transformar el conocimiento por escrito, en coherencia con los temas, los propósitos comunicativos y las convenciones discursivas de los textos que producirán."
     },
     {
-      "codigo": "LL-LEES-3y4-OAC-05",
+      "codigo": "OA 5",
       "descripcion": "Buscar, evaluar y seleccionar rigurosamente fuentes disponibles en soportes impresos y digitales, considerando la validez, veracidad y responsabilidad de su autoría."
     }
   ],
   "unidades": [
     {
       "numero": 1,
-      "nombre": "Procesando información"
+      "nombre": "Procesando información",
+      "oa": [
+        {
+          "codigo": "OA 3",
+          "descripcion": "Utilizar diversas estrategias para registrar y procesar información obtenida en soportes impresos o digitales, en coherencia con el tema, los propósitos comunicativos y las convenciones discursivas de los textos que producirán."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Buscar, evaluar y seleccionar rigurosamente fuentes disponibles en soportes impresos y digitales, considerando la validez, veracidad y responsabilidad de su autoría."
+        }
+      ]
     },
     {
       "numero": 2,
-      "nombre": "Conociendo las comunidades especializadas"
+      "nombre": "Conociendo las comunidades especializadas",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Producir textos pertenecientes a diversos géneros discursivos académicos, en los cuales se gestione información recogida de distintas fuentes y se demuestre dominio especializado de un tema."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Buscar, evaluar y seleccionar rigurosamente fuentes disponibles en soportes impresos y digitales, considerando la validez, veracidad y responsabilidad de su autoría."
+        }
+      ]
     },
     {
       "numero": 3,
-      "nombre": "Transformando el conocimiento"
+      "nombre": "Transformando el conocimiento",
+      "oa": [
+        {
+          "codigo": "OA 2",
+          "descripcion": "Participar de manera activa en procesos colaborativos de producción de textos especializados —como autor, lector, revisor— al interior de una comunidad de “pares especialistas” que leen, escriben y aprenden sobre un tema en particular."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Utilizar diversas estrategias para construir y transformar el conocimiento por escrito, en coherencia con los temas, los propósitos comunicativos y las convenciones discursivas de los textos que producirán."
+        }
+      ]
     },
     {
       "numero": 4,
-      "nombre": "Colaborando en la construcción del conocimiento"
+      "nombre": "Colaborando en la construcción del conocimiento",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Producir textos pertenecientes a diversos géneros discursivos académicos, en los cuales se gestione información recogida de distintas fuentes y se demuestre dominio especializado de un tema."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Participar de manera activa en procesos colaborativos de producción de textos especializados —como autor, lector, revisor— al interior de una comunidad de “pares especialistas” que leen, escriben y aprenden sobre un tema en particular."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Utilizar diversas estrategias para construir y transformar el conocimiento por escrito, en coherencia con los temas, los propósitos comunicativos y las convenciones discursivas de los textos que producirán."
+        }
+      ]
     }
   ],
-  "estado_curricular": "CONTENIDO CARGADO"
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Lectura y Escritura Especializada 3° y 4° Medio.pdf"
 }

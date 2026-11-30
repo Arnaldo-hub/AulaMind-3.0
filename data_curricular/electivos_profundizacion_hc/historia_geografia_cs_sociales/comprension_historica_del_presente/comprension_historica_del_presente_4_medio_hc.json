@@ -6,7 +6,55 @@
   "asignatura": "Comprensión histórica del presente",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Analizar diversas perspectivas historiográficas sobre cambios recientes en la sociedad chilena y su impacto a nivel local, considerando procesos de democratización como el fortalecimiento de la sociedad civil y el respeto a los derechos humanos, la búsqueda de la disminución de la desigualdad, y la inclusión creciente de nuevos grupos y movimientos sociales."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Analizar diversas perspectivas historiográficas sobre procesos de la historia reciente, considerando la importancia del conocimiento histórico en la sociedad y el protagonismo de individuos y grupos en cuanto sujetos históricos."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Elaborar preguntas y explicaciones históricas a partir de problemas o tópicos del presente en el contexto local y nacional, considerando categorías y metodologías propias de la disciplina."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Proponer iniciativas que contribuyan al mejoramiento de la sociedad en la que viven, considerando antecedentes y fundamentos históricos en el marco de una sociedad democrática e inclusiva."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Participar en el desarrollo de iniciativas de historia local, recogiendo relatos y fuentes propias de la comunidad cercana para relevar espacios de memoria. Formación Diferenciada"
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Conocimiento y comprensión histórica",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Analizar diversas perspectivas historiográficas sobre cambios recientes en la sociedad chilena y su impacto a nivel local, considerando procesos de democratización como el fortalecimiento de la sociedad civil y el respeto a los derechos humanos, la búsqueda de la disminución de la desigualdad, y la inclusión creciente de nuevos grupos y movimientos sociales."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Analizar diversas perspectivas historiográficas sobre procesos de la historia reciente, considerando la importancia del conocimiento histórico en la sociedad y el protagonismo de individuos y grupos en cuanto sujetos históricos."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Elaborar preguntas y explicaciones históricas a partir de problemas o tópicos del presente en el contexto local y nacional, considerando categorías y metodologías propias de la disciplina."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Proponer iniciativas que contribuyan al mejoramiento de la sociedad en la que viven, considerando antecedentes y fundamentos históricos en el marco de una sociedad democrática e inclusiva."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Participar en el desarrollo de iniciativas de historia local, recogiendo relatos y fuentes propias de la comunidad cercana para relevar espacios de memoria. Formación Diferenciada"
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Comprensión Histórica del Presente 3° y 4° Medio.pdf"
 }

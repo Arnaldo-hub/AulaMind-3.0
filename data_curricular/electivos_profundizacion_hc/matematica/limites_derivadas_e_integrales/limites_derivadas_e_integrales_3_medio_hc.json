@@ -6,7 +6,55 @@
   "asignatura": "Límites, derivadas e integrales",
   "curso": "3° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Utilizar diversas formas de representación al argumentar acerca de la resultante de la composición de funciones y la existencia de la función inversa de una función dada."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Argumentar acerca de la existencia de límites de funciones en el infinito y en un punto para determinar convergencia y continuidad en contextos matemáticos, de las ciencias y de la vida diaria, en forma manuscrita y utilizando herramientas tecnológicas digitales."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "No es necesario seguir un orden lineal al enseñar el proceso de investigación, se puede trabajar cada uno de los"
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Resolver problemas que involucren crecimiento o decrecimiento, concavidad, puntos máximos, mínimos o de inflexión de una función, a partir del cálculo de la primera y segunda derivada, en forma manuscrita y utilizando herramientas tecnológicas digitales."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Modelar situaciones o fenómenos que involucren el concepto de integral como área bajo la curva en contextos matemáticos, de las ciencias y de la vida diaria, en forma manuscrita y utilizando herramientas tecnológicas digitales, y evaluar la necesidad eventual de ajustar el modelo obtenido. Formación Diferenciada"
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Utilizar diversas formas de representación al argumentar acerca de la resultante de la composición de funciones y la existencia de la función inversa de una función dada."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Argumentar acerca de la existencia de límites de funciones en el infinito y en un punto para determinar convergencia y continuidad en contextos matemáticos, de las ciencias y de la vida diaria, en forma manuscrita y utilizando herramientas tecnológicas digitales."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "No es necesario seguir un orden lineal al enseñar el proceso de investigación, se puede trabajar cada uno de los"
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Resolver problemas que involucren crecimiento o decrecimiento, concavidad, puntos máximos, mínimos o de inflexión de una función, a partir del cálculo de la primera y segunda derivada, en forma manuscrita y utilizando herramientas tecnológicas digitales."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Modelar situaciones o fenómenos que involucren el concepto de integral como área bajo la curva en contextos matemáticos, de las ciencias y de la vida diaria, en forma manuscrita y utilizando herramientas tecnológicas digitales, y evaluar la necesidad eventual de ajustar el modelo obtenido. Formación Diferenciada"
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Límites, Derivadas e Integrales 3° y 4° Medio.pdf"
 }

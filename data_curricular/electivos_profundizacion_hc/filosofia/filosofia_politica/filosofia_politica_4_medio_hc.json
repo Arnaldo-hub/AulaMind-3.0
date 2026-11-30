@@ -6,7 +6,63 @@
   "asignatura": "Filosofía política",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Formular preguntas e hipótesis acerca de un problema político a partir de la lectura de textos filosóficos fundamentales, considerando diversas perspectivas y métodos propios de la disciplina."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Evaluar críticamente, desde el horizonte del bien común, las relaciones de poder y su expresión tanto en la institucionalidad política como entre los individuos de una sociedad en contextos de la vida cotidiana."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Examinar críticamente textos de la tradición filosófica que expresen diversas perspectivas sobre la justicia, la libertad, la responsabilidad, la igualdad y la felicidad, considerando cómo estos conceptos se relacionan con diversas visiones del ser humano, la ética y la política."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Participar activamente en diálogos filosóficos acerca de las formas de organización del poder en la sociedad, sus fundamentos y finalidades, tomando en cuenta diversas posiciones acerca del Estado, los actores sociales y las instituciones."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Investigar problemas sociales relacionados con sus contextos y la desigualdad de género, considerando diversas perspectivas filosóficas, cuidando la rigurosidad argumentativa, proponiendo soluciones para su mejora y utilizando diferentes formas de expresión."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Distinguir argumentos válidos o falaces, a fin de comparar razonamientos filosóficos relativos al poder y la política desde diversas corrientes de pensamiento filosófico y posicionarse de modo consistente frente a ellos."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Formular preguntas e hipótesis acerca de un problema político a partir de la lectura de textos filosóficos fundamentales, considerando diversas perspectivas y métodos propios de la disciplina."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Evaluar críticamente, desde el horizonte del bien común, las relaciones de poder y su expresión tanto en la institucionalidad política como entre los individuos de una sociedad en contextos de la vida cotidiana."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Examinar críticamente textos de la tradición filosófica que expresen diversas perspectivas sobre la justicia, la libertad, la responsabilidad, la igualdad y la felicidad, considerando cómo estos conceptos se relacionan con diversas visiones del ser humano, la ética y la política."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Participar activamente en diálogos filosóficos acerca de las formas de organización del poder en la sociedad, sus fundamentos y finalidades, tomando en cuenta diversas posiciones acerca del Estado, los actores sociales y las instituciones."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Investigar problemas sociales relacionados con sus contextos y la desigualdad de género, considerando diversas perspectivas filosóficas, cuidando la rigurosidad argumentativa, proponiendo soluciones para su mejora y utilizando diferentes formas de expresión."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Distinguir argumentos válidos o falaces, a fin de comparar razonamientos filosóficos relativos al poder y la política desde diversas corrientes de pensamiento filosófico y posicionarse de modo consistente frente a ellos."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Filosofía Política.pdf"
 }

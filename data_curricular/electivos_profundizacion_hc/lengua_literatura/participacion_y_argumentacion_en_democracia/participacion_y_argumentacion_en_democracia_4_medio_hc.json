@@ -8,51 +8,100 @@
   "cobertura_curricular": "3° y 4° medio HC",
   "oa": [
     {
-      "codigo": "LL-PADM-3y4-OAC-01",
-      "descripcion": "Construir colectivamente conclusiones, soluciones, preguntas, hipótesis o acuerdos o que surjan de discusiones argumentadas y razonadas, en torno a temas controversiales de la vida y la sociedad actual."
+      "codigo": "OA 1",
+      "descripcion": "Construir colectivamente conclusiones, soluciones, preguntas, hipótesis o acuerdos que surjan de discusiones argumentadas y razonadas, en torno a temas controversiales de la vida y la sociedad actual."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-02",
-      "descripcion": "Dialogar argumentativamente, privilegiando el componente racional de la argumentación, estableciendo relaciones lógicas válidas y extrayendo conclusiones razonadas."
+      "codigo": "OA 2",
+      "descripcion": "Dialogar argumentativamente, privilegiando el componente racional de la argumentación, estableciendo relaciones lógicas y extrayendo conclusiones razonadas."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-03",
-      "descripcion": "Evaluar diversas formas en que se legitima el conocimiento contenido en los discursos, a partir del análisis crítico de sus modos de generación y su aceptabilidad, suficiencia y pertinencia."
+      "codigo": "OA 3",
+      "descripcion": "Evaluar diversas formas en que se legitima el conocimiento en los discursos (investigación científica, autoridad, experiencia personal, entre otras), a partir del análisis crítico de sus modos de generación y su pertinencia al ámbito de participación y a la comunidad discursiva."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-04",
-      "descripcion": "Elaborar argumentos, basándose en evidencias o información pública legitimada, pertinentes al tema o problema analizado."
+      "codigo": "OA 4",
+      "descripcion": "Elaborar argumentos basándose en evidencias o información pública legitimada pertinentes al tema o problema analizado."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-05",
-      "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+      "codigo": "OA 5",
+      "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-06",
-      "descripcion": "Evaluar críticamente argumentaciones surgidas en distintos ámbitos de la sociedad, enfocándose en sus alcances, pertinencia, legitimidad de las evidencias y relaciones lógicas."
+      "codigo": "OA 6",
+      "descripcion": "Evaluar críticamente argumentaciones surgidas en distintos ámbitos de la sociedad, enfocándose en los alcances que tienen en la comunidad, su pertinencia al tema analizado y al propósito perseguido, la legitimidad de las evidencias proporcionadas y las relaciones lógicas establecidas."
     },
     {
-      "codigo": "LL-PADM-3y4-OAC-07",
-      "descripcion": "Construir una postura personal sobre diversos temas controversiales y problemáticas de la sociedad, a partir de sus investigaciones y de la evaluación y confrontación de argumentaciones y evidencias."
+      "codigo": "OA 7",
+      "descripcion": "Construir una postura personal sobre diversos temas controversiales y problemáticas de la sociedad, a partir de sus investigaciones y de la evaluación y confrontación de argumentaciones y evidencias en torno a estos. Formación Diferenciada Humanístico-Científica Panorama anual"
     }
   ],
   "unidades": [
     {
       "numero": 1,
-      "nombre": "Argumentación en distintos ámbitos de participación social"
+      "nombre": "Argumentación en distintos ámbitos de participación social",
+      "oa": [
+        {
+          "codigo": "OA 3",
+          "descripcion": "Evaluar diversas formas en que se legitima el conocimiento en los discursos (investigación científica, autoridad, experiencia personal, entre otras), a partir del análisis crítico de sus modos de generación y su pertinencia al ámbito de participación y a la comunidad discursiva."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
     },
     {
       "numero": 2,
-      "nombre": "La argumentación situada críticamente"
+      "nombre": "La argumentación situada críticamente",
+      "oa": [
+        {
+          "codigo": "OA 6",
+          "descripcion": "Evaluar críticamente argumentaciones surgidas en distintos ámbitos de la sociedad, enfocándose en los alcances que tienen en la comunidad, su pertinencia al tema analizado y al propósito perseguido, la legitimidad de las evidencias proporcionadas y las relaciones lógicas establecidas."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Elaborar argumentos basándose en evidencias o información pública legitimada pertinentes al tema o problema analizado."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
     },
     {
       "numero": 3,
-      "nombre": "Discusión razonada y rigurosa"
+      "nombre": "Discusión razonada y rigurosa",
+      "oa": [
+        {
+          "codigo": "OA 2",
+          "descripcion": "Dialogar argumentativamente, privilegiando el componente racional de la argumentación, estableciendo relaciones lógicas y extrayendo conclusiones razonadas."
+        },
+        {
+          "codigo": "OA 1",
+          "descripcion": "Construir colectivamente conclusiones, soluciones, preguntas, hipótesis o acuerdos que surjan de discusiones argumentadas y razonadas, en torno a temas controversiales de la vida y la sociedad actual."
+        }
+      ]
     },
     {
       "numero": 4,
-      "nombre": "Construcción de un discurso sobre una controversia"
+      "nombre": "Construcción de un discurso sobre una controversia",
+      "oa": [
+        {
+          "codigo": "OA 7",
+          "descripcion": "Construir una postura personal sobre diversos temas controversiales y problemáticas de la sociedad, a partir de sus investigaciones y de la evaluación y confrontación de argumentaciones y evidencias en torno a estos. Formación Diferenciada Humanístico-Científica Panorama anual"
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Elaborar argumentos basándose en evidencias o información pública legitimada pertinentes al tema o problema analizado."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Utilizar formas de argumentación y de legitimación del conocimiento, pertinentes al ámbito de participación, a la comunidad discursiva y a los propósitos de sus argumentaciones."
+        }
+      ]
     }
   ],
-  "estado_curricular": "CONTENIDO CARGADO"
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Participación y Argumentación en Democracia 3° y 4° Medio.pdf"
 }

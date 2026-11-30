@@ -6,7 +6,63 @@
   "asignatura": "Geografía, territorio y desafíos socioambientales",
   "curso": "3° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Explicar el espacio geográfico como una construcción social producto de las interacciones entre los grupos humanos y el medio, que influyen en las múltiples dimensiones de la vida en sociedad."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Reconocer las dinámicas físico-naturales que configuran el territorio nacional, considerando la interdependencia y fragilidad de los ambientes, y su importancia para la vida en sociedad."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Analizar las decisiones políticas, económicas y sociales que se toman en torno a los espacios geográficos locales y nacionales, considerando los distintos actores que participan de ellas y el impacto que tienen en el entorno natural."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Evaluar la organización territorial y ambiental del país y los instrumentos de planificación que la regulan, considerando criterios tales como accesibilidad, conectividad, conservación, preservación, reducción de riesgos, sustentabilidad ambiental y justicia socioespacial."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Reconocer el carácter social del riesgo de desastres que caracteriza a la geografía de Chile, considerando los diferentes usos del espacio y sus condiciones territoriales y ambientales."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Recoger, sistematizar y comunicar información sobre procesos y dinámicas espaciales, mediante el uso de estrategias y metodologías propias de la geografía, como interpretación y análisis de cartografía, georreferenciación y uso de imágenes, estadísticas e información geográfica, trabajo de campo, entrevistas, encuestas, mapeos participativos y escalas de percepción, entre otros. 3° y 4° medio Formación Diferenciada"
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Conocimiento y comprensión",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Explicar el espacio geográfico como una construcción social producto de las interacciones entre los grupos humanos y el medio, que influyen en las múltiples dimensiones de la vida en sociedad."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Reconocer las dinámicas físico-naturales que configuran el territorio nacional, considerando la interdependencia y fragilidad de los ambientes, y su importancia para la vida en sociedad."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Analizar las decisiones políticas, económicas y sociales que se toman en torno a los espacios geográficos locales y nacionales, considerando los distintos actores que participan de ellas y el impacto que tienen en el entorno natural."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Evaluar la organización territorial y ambiental del país y los instrumentos de planificación que la regulan, considerando criterios tales como accesibilidad, conectividad, conservación, preservación, reducción de riesgos, sustentabilidad ambiental y justicia socioespacial."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Reconocer el carácter social del riesgo de desastres que caracteriza a la geografía de Chile, considerando los diferentes usos del espacio y sus condiciones territoriales y ambientales."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Recoger, sistematizar y comunicar información sobre procesos y dinámicas espaciales, mediante el uso de estrategias y metodologías propias de la geografía, como interpretación y análisis de cartografía, georreferenciación y uso de imágenes, estadísticas e información geográfica, trabajo de campo, entrevistas, encuestas, mapeos participativos y escalas de percepción, entre otros. 3° y 4° medio Formación Diferenciada"
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Geografía, Territorio y Desafíos socioambientales 3° y 4° Medio.pdf"
 }

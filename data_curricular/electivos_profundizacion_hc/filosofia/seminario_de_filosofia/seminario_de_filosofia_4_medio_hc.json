@@ -6,7 +6,55 @@
   "asignatura": "Seminario de filosofía",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Explicar textos filosóficos que aborden un problema presente en la historia de la filosofía, considerando sus antecedentes, principales planteamientos, supuestos y contexto sociocultural."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Evaluar y contrastar métodos de razonamiento para abordar un concepto o problema filosófico."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Analizar el devenir de un problema filosófico presente en la historia de la filosofía, considerando sus continuidades, cambios e impactos en la sociedad, y utilizando diversas formas de expresión."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Participar activamente en diálogos filosóficos sobre preguntas y/o conceptos filosóficos, y su relación tanto con su vida como con fenómenos sociales y culturales contemporáneos."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Formular una tesis filosófica con respecto a un problema relevante para su contexto, a partir de una investigación sobre diversas perspectivas filosóficas presentes en la historia de la filosofía."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Explicar textos filosóficos que aborden un problema presente en la historia de la filosofía, considerando sus antecedentes, principales planteamientos, supuestos y contexto sociocultural."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Evaluar y contrastar métodos de razonamiento para abordar un concepto o problema filosófico."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Analizar el devenir de un problema filosófico presente en la historia de la filosofía, considerando sus continuidades, cambios e impactos en la sociedad, y utilizando diversas formas de expresión."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Participar activamente en diálogos filosóficos sobre preguntas y/o conceptos filosóficos, y su relación tanto con su vida como con fenómenos sociales y culturales contemporáneos."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Formular una tesis filosófica con respecto a un problema relevante para su contexto, a partir de una investigación sobre diversas perspectivas filosóficas presentes en la historia de la filosofía."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Seminario de Filosofía 3° y 4° Medio.pdf"
 }

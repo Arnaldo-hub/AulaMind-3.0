@@ -6,7 +6,63 @@
   "asignatura": "Ciencias del ejercicio físico y deportivo",
   "curso": "3° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Practicar una variedad de actividades físico-deportivas que sean de su interés, respetando sus necesidades e individualidades."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Evaluar las adaptaciones agudas y crónicas que provoca el ejercicio físico para comprender el impacto que este produce en el rendimiento físico y deportivo."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Implementar y evaluar programas de entrenamiento físico para mejorar su condición física y la de otros."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Analizar los efectos que provoca la actividad física, la alimentación saludable y las ayudas ergogénicas en el rendimiento físico y deportivo."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Diseñar y aplicar diferentes sistemas de entrenamiento para mejorar su rendimiento físico y deportivo."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Analizar factores fisiológicos, biomecánicos, psicológicos y sociológicos que influyen en el rendimiento físico y deportivo."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Practicar una variedad de actividades físico-deportivas que sean de su interés, respetando sus necesidades e individualidades."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Evaluar las adaptaciones agudas y crónicas que provoca el ejercicio físico para comprender el impacto que este produce en el rendimiento físico y deportivo."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Implementar y evaluar programas de entrenamiento físico para mejorar su condición física y la de otros."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Analizar los efectos que provoca la actividad física, la alimentación saludable y las ayudas ergogénicas en el rendimiento físico y deportivo."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Diseñar y aplicar diferentes sistemas de entrenamiento para mejorar su rendimiento físico y deportivo."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Analizar factores fisiológicos, biomecánicos, psicológicos y sociológicos que influyen en el rendimiento físico y deportivo."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Ciencia del Ejercicio Físico y Deportivo 3° y 4° Medio.pdf"
 }

@@ -6,7 +6,71 @@
   "asignatura": "Estética",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Analizar textos filosóficos referidos a conceptos y problemas estéticos fundamentales, como la belleza, la demarcación del arte, la experiencia estética, la percepción sensible, los propósitos de la creación artística, entre otros."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Evaluar posiciones de filósofos y escuelas de filosofía respecto de las principales cuestiones de la estética, contrastando sus métodos de razonamiento e implicancias en la vida cotidiana."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Explicar fenómenos que han influido en la historia de la estética, como las creencias religiosas, los cambios tecnológicos, los procesos históricos, entre otros, y evaluar su impacto."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Investigar relaciones entre el arte, la moral y la política, considerando el análisis de textos filosóficos y obras artísticas que aborden este problema."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Interpretar obras artísticas (visuales, musicales, literarias, teatrales, audiovisuales, dancísticas, entre otras), considerando conceptos filosóficos, corrientes de la teoría del arte y temas de la sociedad actual."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Dialogar, a partir de conceptos filosóficos, sobre la función del arte y la experiencia estética en la cultura y la sociedad, procurando el desarrollo de visiones personales y colectivas."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Elaborar una visión personal respecto de la influencia de la sociedad y la cultura actual en la experiencia y sensibilidad de los seres humanos, considerando diversas perspectivas filosóficas y utilizando diversas formas de expresión."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Analizar textos filosóficos referidos a conceptos y problemas estéticos fundamentales, como la belleza, la demarcación del arte, la experiencia estética, la percepción sensible, los propósitos de la creación artística, entre otros."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Evaluar posiciones de filósofos y escuelas de filosofía respecto de las principales cuestiones de la estética, contrastando sus métodos de razonamiento e implicancias en la vida cotidiana."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Explicar fenómenos que han influido en la historia de la estética, como las creencias religiosas, los cambios tecnológicos, los procesos históricos, entre otros, y evaluar su impacto."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Investigar relaciones entre el arte, la moral y la política, considerando el análisis de textos filosóficos y obras artísticas que aborden este problema."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Interpretar obras artísticas (visuales, musicales, literarias, teatrales, audiovisuales, dancísticas, entre otras), considerando conceptos filosóficos, corrientes de la teoría del arte y temas de la sociedad actual."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Dialogar, a partir de conceptos filosóficos, sobre la función del arte y la experiencia estética en la cultura y la sociedad, procurando el desarrollo de visiones personales y colectivas."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Elaborar una visión personal respecto de la influencia de la sociedad y la cultura actual en la experiencia y sensibilidad de los seres humanos, considerando diversas perspectivas filosóficas y utilizando diversas formas de expresión."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Estética 3° y 4° Medio.pdf"
 }

@@ -6,7 +6,63 @@
   "asignatura": "Pensamiento computacional y programación",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Aplicar conceptos de Ciencias de la Computación –abstracción, organización lógica de datos, análisis de soluciones alternativas y generalización– al crear el código de una solución computacional."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Representar diferentes tipos de datos en una variedad de formas que incluya textos, sonidos, imágenes y números."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "No es necesario seguir un orden lineal al enseñar el proceso de investigación, se puede trabajar cada uno de los"
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Crear aplicaciones y realizar análisis, mediante procesadores simbólicos, de geometría dinámica y de análisis estadístico."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Desarrollar aplicaciones para dispositivos móviles y para dispositivos provistos de sensores y mecanismos de control."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Utilizar la tecnología digital, y la información personal y privada que esta contiene, de una forma creativa, respetuosa y responsable."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Aplicar conceptos de Ciencias de la Computación –abstracción, organización lógica de datos, análisis de soluciones alternativas y generalización– al crear el código de una solución computacional."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Representar diferentes tipos de datos en una variedad de formas que incluya textos, sonidos, imágenes y números."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "No es necesario seguir un orden lineal al enseñar el proceso de investigación, se puede trabajar cada uno de los"
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Crear aplicaciones y realizar análisis, mediante procesadores simbólicos, de geometría dinámica y de análisis estadístico."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Desarrollar aplicaciones para dispositivos móviles y para dispositivos provistos de sensores y mecanismos de control."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Utilizar la tecnología digital, y la información personal y privada que esta contiene, de una forma creativa, respetuosa y responsable."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "pensamiento Computacional y Programación 3° y 4° Medio.pdf"
 }

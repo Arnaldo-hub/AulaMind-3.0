@@ -6,7 +6,63 @@
   "asignatura": "Promoción de estilos de vida activos y saludables",
   "curso": "3° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Practicar una variedad de actividades físicas de intensidad moderada a vigorosa que sean de su interés, para adquirir un estilo de vida activo saludable."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Valorar los beneficios del ejercicio físico en la salud para promover un estilo de vida activo saludable."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Implementar programas de entrenamiento para mejorar la condición física asociada a la salud (resistencia, fuerza, flexibilidad, composición corporal)"
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Evaluar el impacto que produce el ejercicio físico para la salud y el bienestar personal y social."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Mantener un estilo de vida activo saludable por medio de la práctica regular de una variedad de actividades físicas que sean de su interés."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Diseñar y aplicar una variedad de acciones y estrategias, utilizando las posibilidades que ofrece la tecnología y el entorno, para adquirir un estilo de vida activo saludable."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Practicar una variedad de actividades físicas de intensidad moderada a vigorosa que sean de su interés, para adquirir un estilo de vida activo saludable."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Valorar los beneficios del ejercicio físico en la salud para promover un estilo de vida activo saludable."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Implementar programas de entrenamiento para mejorar la condición física asociada a la salud (resistencia, fuerza, flexibilidad, composición corporal)"
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Evaluar el impacto que produce el ejercicio físico para la salud y el bienestar personal y social."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Mantener un estilo de vida activo saludable por medio de la práctica regular de una variedad de actividades físicas que sean de su interés."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Diseñar y aplicar una variedad de acciones y estrategias, utilizando las posibilidades que ofrece la tecnología y el entorno, para adquirir un estilo de vida activo saludable."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Promoción de Estilos de Vida Activos y Saludables 3° y 4° Medio.pdf"
 }
