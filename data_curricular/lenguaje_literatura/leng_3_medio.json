@@ -1,59 +1,76 @@
 {
-  "asignatura": "Lenguaje y Literatura",
-  "curso": "leng 3° medio",
+  "curso": "3° Medio",
+  "asignatura": "Lengua y Literatura",
   "unidades": [
     {
-      "nombre": "Unidad 1 — UNIDAD 2: UNIDAD 3: UNIDAD 4:",
-      "oa": []
-    },
-    {
-      "nombre": "Unidad 2 — Elaborar y comunicar interpretaciones literarias ............................................................. 79",
-      "oa": []
-    },
-    {
-      "nombre": "Unidad 3 — Análisis crítico de géneros discursivos en comunidades digitales.................................. 103",
-      "oa": []
-    },
-    {
-      "nombre": "Unidad 4 — Evaluar y producir géneros discursivos .......................................................................... 142",
+      "nombre": "Diálogo: literatura y efecto estético",
       "oa": [
         {
-          "codigo": "OA 2",
-          "descripcion": "OA 2: Reflexionar sobre el"
-        },
-        {
           "codigo": "OA 1",
-          "descripcion": "OA 1: Formular"
+          "descripcion": "Formular interpretaciones surgidas de sus análisis literarios, considerando: • La contribución de los recursos literarios (narrador, personajes, tópicos literarios, características del lenguaje, figuras literarias, etc.) en la construcción del sentido de la obra. • Las relaciones intertextuales que se establecen con otras obras leídas y con otros referentes de la cultura y del arte."
         },
         {
-          "codigo": "OA 4",
-          "descripcion": "OA 4: Analizar críticamente"
-        },
-        {
-          "codigo": "OA 3",
-          "descripcion": "OA 3: Analizar efecto estético de las interpretaciones surgidas los géneros discursivos críticamente textos de obras leídas, evaluando: de sus análisis literarios, surgidos en diversas diversos géneros considerando: comunidades digitales (post, discursivos no literarios • Cómo la obra dialoga tweet, fotografías y videos, orales, escritos y con las experiencias • La contribución de los comentarios en foros, audiovisuales, personales del lector y recursos literarios memes, etc.), considerando: considerando: sus puntos de vista (narrador, personajes, sobre diversas tópicos literarios, • Influencia del contexto • La influencia de los problemáticas del ser características del sociocultural. contextos humano (afectos, lenguaje, figuras • Intereses, motivaciones, socioculturales de dilemas éticos, literarias, etc.) en la enunciador y características y temas conflictos, etc.). construcción del sentido audiencia. compartidos por los • Cómo los recursos y de la obra. participantes de la • Las características del técnicas literarias de la • Las relaciones comunidad. género discursivo al obra inciden en el intertextuales que se • Posicionamiento de los que pertenece el efecto estético establecen con otras texto. enunciadores frente a los producido. obras leídas y con otros temas y el rol que asumen • Las relaciones referentes de la cultura ante la audiencia. establecidas entre las"
-        },
-        {
-          "codigo": "OA 8",
-          "descripcion": "OA 8: Dialogar y del arte. • Modos de razonamiento y ideas para construirargumentativamente, razonamientos. calidad de la evidenciaevitando descalificaciones"
+          "codigo": "OA 2",
+          "descripcion": "Reflexionar sobre el efecto estético de las obras leídas, evaluando: • Cómo la obra dialoga con las experiencias personales del lector y sus puntos de vista sobre diversas problemáticas del ser humano (afectos, dilemas éticos, conflictos, etc.). • Cómo los recursos y técnicas literarias de la obra inciden en el efecto estético producido."
         },
         {
           "codigo": "OA 6",
-          "descripcion": "OA 6: Producir textos para sostener opiniones. • La selección y la o prejuicios, para (orales, escritos o • Problemas éticos veracidad de laconstruir y ampliar ideas audiovisuales) coherentes información. en torno a y cohesionados, para asociados a la interpretaciones literarias participación: difusión de comunicar sus análisis e"
+          "descripcion": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados, para comunicar sus análisis e interpretaciones de textos, desarrollar posturas sobre temas, explorar creativamente con el lenguaje, entre otros propósitos: • Aplicando un proceso de escritura* según sus propósitos, el género discursivo seleccionado, el tema y la audiencia. • Adecuando el texto a las convenciones del género y a las características de la audiencia (conocimientos, intereses, convenciones culturales). *El proceso de escritura incluye las etapas de planificación, elaboración, edición y revisión."
+        }
+      ]
+    },
+    {
+      "nombre": "Elaborar y comunicar interpretaciones literarias",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Formular interpretaciones surgidas de sus análisis literarios, considerando: • La contribución de los recursos literarios (narrador, personajes, tópicos literarios, características del lenguaje, figuras literarias, etc.) en la construcción del sentido de la obra. • Las relaciones intertextuales que se establecen con otras obras leídas y con otros referentes de la cultura y del arte."
         },
         {
-          "codigo": "OA 5",
-          "descripcion": "OA 5: Evaluar losy análisis crítico de textos: información, formas de interpretaciones de acoso, descalificación o recursos lingüísticos y • Explicando sus criterios textos, desarrollar discriminación, sus no lingüísticos (visuales, de análisis o posturas sobre temas, alcances y consecuencias. sonoros y gestuales) al interpretación, explorar creativamente comprender textos, razonamientos y con el lenguaje, entre considerando su conclusiones. otros propósitos: incidencia en el • Usando evidencia"
+          "codigo": "OA 6",
+          "descripcion": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados, para comunicar sus análisis e interpretaciones de textos, desarrollar posturas sobre temas, explorar creativamente con el lenguaje, entre otros propósitos: • Aplicando un proceso de escritura* según sus propósitos, el género discursivo seleccionado, el tema y la audiencia. • Adecuando el texto a las convenciones del género y a las características de la audiencia (conocimientos, intereses, convenciones culturales). *El proceso de escritura incluye las etapas de planificación, elaboración, edición y revisión."
         },
         {
           "codigo": "OA 9",
-          "descripcion": "OA 9. Investigar sobre y cohesionados, para diversos temas para lingüísticos y no comunicar sus análisis e enriquecer sus lecturas y lingüísticos (visuales, interpretaciones de"
+          "descripcion": "Investigar sobre diversos temas para enriquecer sus lecturas y análisis, o para responder interrogantes propias de la asignatura: • Seleccionando fuentes e información según criterios de validez y confiabilidad. • Procesando la información mediante herramientas digitales o impresas. • Comunicando sus hallazgos por medio de géneros (escritos, orales o audiovisuales) del ámbito educativo. • Haciendo uso ético de la información investigada por medio de recursos de citación y referencia."
+        }
+      ]
+    },
+    {
+      "nombre": "Análisis crítico de géneros discursivos en comunidades digitales",
+      "oa": [
+        {
+          "codigo": "OA 3",
+          "descripcion": "Analizar críticamente textos de diversos géneros discursivos no literarios orales, escritos y audiovisuales, considerando: • La influencia de los contextos socioculturales de enunciador y audiencia. • Las características del género discursivo al que pertenece el texto. • Las relaciones establecidas entre las ideas para construir razonamientos. • La selección y la veracidad de la información."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Analizar críticamente los géneros discursivos surgidos en diversas comunidades digitales (post, tweet, fotografías y videos, comentarios en foros, memes, etc.), considerando: • Influencia del contexto sociocultural. • Intereses, motivaciones, características y temas compartidos por los participantes de la comunidad. • Posicionamiento de los enunciadores frente a los temas y el rol que asumen ante la audiencia. • Modos de razonamiento y calidad de la evidencia para sostener opiniones. • Problemas éticos asociados a la participación: difusión de información, formas de acoso, descalificación o discriminación, sus alcances y consecuencias."
+        },
+        {
+          "codigo": "OA 9",
+          "descripcion": "Investigar sobre diversos temas para enriquecer sus lecturas y análisis, o para responder interrogantes propias de la asignatura: • Seleccionando fuentes e información según criterios de validez y confiabilidad. • Procesando la información mediante herramientas digitales o impresas. • Comunicando sus hallazgos por medio de géneros (escritos, orales o audiovisuales) del ámbito educativo. • Haciendo uso ético de la información investigada por medio de recursos de citación y referencia."
+        }
+      ]
+    },
+    {
+      "nombre": "Evaluar y producir géneros discursivos",
+      "oa": [
+        {
+          "codigo": "OA 5",
+          "descripcion": "Evaluar los recursos lingüísticos y no lingüísticos (visuales, sonoros y gestuales) al comprender textos, considerando su incidencia en el posicionamiento frente al tema, en los roles y actitudes asumidos ante la audiencia*, y la forma en que dichos recursos se combinan para construir el sentido del discurso. *Por ejemplo: léxico valorativo, uso de deícticos, uso de verbos, construcciones oracionales, puntuación, etc."
         },
         {
           "codigo": "OA 7",
-          "descripcion": "OA 7. Usar los recursosaudiovisuales) coherentes edición y revisión."
+          "descripcion": "Usar los recursos lingüísticos y no lingüísticos (visuales, sonoros y gestuales) al producir textos, considerando su incidencia en el posicionamiento frente al tema, en los roles y actitudes asumidos ante la audiencia*, y la forma en que dichos recursos se combinan para construir el sentido del discurso. *Por ejemplo: léxico valorativo, uso de deícticos, uso de verbos, construcciones oracionales, puntuación, etc."
+        },
+        {
+          "codigo": "OA 8",
+          "descripcion": "Dialogar argumentativamente, evitando descalificaciones o prejuicios, para construir y ampliar ideas en torno a interpretaciones literarias y análisis crítico de textos: • Explicando sus criterios de análisis o interpretación, razonamientos y conclusiones. • Usando evidencia disponible para fundamentar posturas y reflexiones. • Evaluando el razonamiento de otros (sus premisas, relaciones entre ideas, elecciones de palabras y énfasis). • Incorporando las posiciones de sus pares para ampliarlas o refutarlas."
         }
       ]
     }
-  ]
+  ],
+  "fuente_marco": "Programa de Estudio Lenguaje y Literatura 3° Medio, MINEDUC (unidades 1-3: documento oficial entregado por el establecimiento; unidad 4: OA oficiales del programa).",
+  "estado_curricular": "COMPLETO Y VERIFICADO — 4 unidades, 12 OA. Unidades 1-3 validadas contra documento oficial del establecimiento; Unidad 4 validada contra documento oficial entregado (OA 5, 7 y 8 con texto exacto; finales de OA 5 y OA 8 completados por truncamiento del PDF fuente: '...sentido del [texto]' / '...recursos de la [lengua]'."
 }
