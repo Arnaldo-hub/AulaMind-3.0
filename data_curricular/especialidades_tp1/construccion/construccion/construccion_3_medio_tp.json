@@ -33,5 +33,43 @@
       "nombre": "Trazado de obras de construcción"
     }
   ],
-  "plan": "Plan común de especialidad"
+  "plan": "Plan común de especialidad",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Leer y utilizar diversos tipos de planos (de arquitectura, de cálculo de obra gruesa, obras viales, terminaciones, fundación y estructura), esquemas y manuales de especificaciones técnicas relacionados con la ejecución de las obras."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Realizar mediciones y controles de verificación de distintas magnitudes para la ejecución de trabajos de trazado y de diversas obras de construcción, utilizando los instrumentos apropiados."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Ejecutar trazados de obras de edificación, obras viales, terminaciones, emplazamiento de obras, fundaciones, estructuras, moldajes y emplazamientos de enfierradura, de acuerdo a planos estructurales o de terminaciones, determinando puntos de referencia, fijando niveles y replanteo, utilizando los equipos e instrumentos apropiados."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar obras de carpintería para la instalación de faenas, utilizando variados elementos de construcción, equipos y herramientas, de acuerdo a trazados establecidos, planos estructurales."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Cubicar manual y digitalmente elementos y materiales requeridos para una obra determinada, utilizando los programas computacionales apropiados, de acuerdo a longitudes, superficies y volúmenes determinados."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Utilizar y realizar mantenimiento básico de equipos, herramientas y maquinarias de la especialidad, de acuerdo a los manuales de funcionamiento de los fabricantes."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Preparar muestras de hormigón, suelos y materiales, así como los equipos e instrumentos de laboratorio necesarios para el análisis de la calidad de los productos finales e intermedios, de acuerdo a especificaciones técnicas."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Llevar registros de información acerca de materiales, stocks, horas de equipos y otros elementos de la obra necesarios para el control de gestión, de acuerdo a formatos y procedimientos establecidos."
+    },
+    {
+      "codigo": "OA 9",
+      "descripcion": "Leer y aplicar normas y simbología de seguridad y prevención de riesgos relacionados con las diversas faenas que realizan, así como resguardar la normativa ambiental."
+    }
+  ]
 }

@@ -22,5 +22,47 @@
     }
   ],
   "estructura_aulamind": "modalidad > sector > especialidad > curso > módulos",
-  "estado_validacion": "Estructura preparada para auditoría final contra Programa de Estudio oficial antes del consolidado definitivo."
+  "estado_validacion": "Estructura preparada para auditoría final contra Programa de Estudio oficial antes del consolidado definitivo.",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Medir y acopiar insumos de madera natural, re manufacturada y restituida, para su recepción y registro, verificando la calidad de los productos, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Leer y utilizar diseños de muebles, puertas y ventanas de madera para su elaboración, y realizar croquis y dibujos en software de la especialidad, para orientar y especificar la demanda del cliente."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Cubicar materiales e insumos, para la fabricación y reparación de muebles, puertas y ventanas de madera, molduras y tabiques de acuerdo a planos y especificaciones técnicas y aplicando los principios matemáticos que corresponda."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Fabricar partes, piezas y estructuras de muebles, puertas y ventanas, molduras y tabiques, de acuerdo a instrucciones, planos y especificaciones técnicas, aplicando diversas técnicas y utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Armar, encuadrar y prensar estructuras de muebles, puertas y ventanas, molduras y tabiques, de acuerdo a instrucciones, planos y especificaciones técnicas, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Proteger, embellecer y terminar, muebles, puertas y ventanas, molduras y tabiques, aplicando técnicas de tallado, impregnación superficial, sellado, pulido, teñido, barnizado, lacado y tapizado, de modo manual y utilizando máquinas, equipos y herramientas adecuadas, resguardando el cumplimiento de los estándares de calidad de acuerdo al diseño."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Resguardar el cumplimiento de los estándares de calidad de fabricación de las piezas y productos, considerando las normas técnicas nacionales e internacionales, las normas de prevención de riesgos, higiene, seguridad industrial y de protección del medioambiente."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Instalar en obra, muebles, puertas y ventanas, molduras y tabiques, incorporando fijaciones y quincallería, de acuerdo a planos y especificaciones técnicas, aplicando técnicas y utilizando equipos y herramientas adecuadas."
+    },
+    {
+      "codigo": "OA 9",
+      "descripcion": "Realizar mantenimiento básico de maquinaria y equipos y afilado de herramientas de corte, de acuerdo a indicaciones del fabricante."
+    },
+    {
+      "codigo": "OA 10",
+      "descripcion": "Embalar y rotular muebles, puertas, ventanas, molduras y tabiques, para su despacho, registrando la información de modo electrónico, utilizando procedimientos y técnicas para resguardar la integridad, calidad y trazabilidad del producto."
+    }
+  ]
 }

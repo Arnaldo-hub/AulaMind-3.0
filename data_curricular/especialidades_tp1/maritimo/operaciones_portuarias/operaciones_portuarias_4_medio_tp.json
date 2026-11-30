@@ -26,5 +26,35 @@
     }
   ],
   "estructura_aulamind": "modalidad > sector > especialidad > curso > módulos",
-  "estado_validacion": "ESTRUCTURADO — requiere auditoría final de nombres y distribución anual contra el Programa de Estudio oficial antes del consolidado definitivo."
+  "estado_validacion": "ESTRUCTURADO — requiere auditoría final de nombres y distribución anual contra el Programa de Estudio oficial antes del consolidado definitivo.",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Controlar la movilización y distribución de las cargas en el sistema portuario, así como los trámites administrativos, cumpliendo con los cronogramas establecidos para cada área, departamento o función, de acuerdo a la planificación general entregada y normativa pertinente."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Realizar las operaciones de estiba y desestiba, aplicando los procedimientos y técnicas que corresponda según el tipo de carga, el medio de transporte y lugar de almacenaje, considerando la simbología, normativa y tratados internacionales."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Consolidar y desconsolidar contenedores, de manera manual o mecanizada, considerando distintos aspectos como cubicación, tipo de estiba, características y simbología del contenedor, entre otros, utilizando las técnicas y métodos que corresponda, y aplicando la normativa pertinente."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Organizar y almacenar diferentes tipos de cargas, incluyendo mercancías peligrosas y refrigeradas, en bodegas, almacenes y espacios de acopio, utilizando procedimientos manuales y mecanizados, distinguiendo los símbolos y características propias de los distintos tipos de cargas y medios de transporte."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Completar y verificar la documentación, en forma digital, para la recepción y el despacho de carga, resguardando que los formatos y secuencias contengan toda la información requerida según el tipo de carga y el transporte a utilizar, de acuerdo a la normativa vigente, aplicando procedimientos y técnicas de administración, cautelando el principio de cero faltas."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Realizar la tramitación aduanera para importaciones, exportaciones, comercio de cabotaje, redestinaciones y tránsito de carga internacional por vías marítima, aérea y terrestre, en los tiempos que corresponda, de acuerdo al tipo de carga, según los requerimientos del consignatario o cliente y aplicando la normativa vigente y tratados internacionales."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Aplicar constantemente las normas de prevención de accidentes en recintos portuarios y manejar procedimientos para extinción de fuego u otras emergencias en instalaciones portuarias, así como principios básicos de primeros auxilios, cumpliendo con el reglamento del Curso Básico de Seguridad en Faenas Portuarias (del Ministerio del Trabajo y Previsión Social)."
+    }
+  ]
 }

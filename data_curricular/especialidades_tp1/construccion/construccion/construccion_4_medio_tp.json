@@ -12,31 +12,19 @@
   "oa_perfil_egreso": [
     {
       "codigo": "OA 1",
-      "descripcion": "Elaborar diseños básicos de apropiada, controlando la calidad y la artículos textiles y de vestuario, seguridad durante el proceso. utilizando herramientas manuales e informáticas de diseño, aplicando"
-    },
-    {
-      "codigo": "OA 7",
-      "descripcion": "Ejecutar terminaciones, planchado cánones de figura humana según y empaquetado de artículos textiles y sexo y edad, tendencias de la moda prendas de vestir, utilizando la e innovaciones con tipos de tela, maquinaria apropiada, seleccionando colores, insumos y productos los insumos y definiendo la secuencia requeridos. óptima de acuerdo con la ficha técnica."
+      "descripcion": "Leer y utilizar diversos tipos de planos (de arquitectura, de cálculo de obra gruesa, obras viales, terminaciones, fundación y estructura), esquemas y manuales de especificaciones técnicas relacionados con la ejecución de las obras."
     },
     {
       "codigo": "OA 2",
-      "descripcion": "Elaborar y transformar moldes para artículos textiles y vestuario de forma"
-    },
-    {
-      "codigo": "OA 8",
-      "descripcion": "Realizar el control de calidad de los manual y digital de acuerdo con productos, considerando el formato fichas técnicas. estándar y las especificaciones técnicas de éstos."
+      "descripcion": "Realizar mediciones y controles de verificación de distintas magnitudes para la ejecución de trabajos de trazado y de diversas obras de construcción, utilizando los instrumentos apropiados."
     },
     {
       "codigo": "OA 3",
-      "descripcion": "Marcar y cortar telas en forma manual o con máquina, considerando la ficha técnica el modelo, tipo de tela, rendimiento, eficiencia del consumo del textil, normas de calidad y seguridad."
+      "descripcion": "Ejecutar trazados de obras de edificación, obras viales, terminaciones, emplazamiento de obras, fundaciones, estructuras, moldajes y emplazamientos de enfierradura, de acuerdo a planos estructurales o de terminaciones, determinando puntos de referencia, fijando niveles y replanteo, utilizando los equipos e instrumentos apropiados."
     },
     {
       "codigo": "OA 4",
-      "descripcion": "Coser, cortar, fusionar, planchar, utilizando diferentes tipos de máquinas, industriales y semiindustriales, de acuerdo con el manual de operaciones y aplicando normas de seguridad."
-    },
-    {
-      "codigo": "OA 9",
-      "descripcion": "Leer y aplicar normas y simbología variados elementos de construcción, de seguridad y prevención de riesgos equipos y herramientas, de acuerdo a relacionados con las diversas faenas trazados establecidos, planos que realizan, así como resguardar la estructurales. normativa ambiental."
+      "descripcion": "Ejecutar obras de carpintería para la instalación de faenas, utilizando variados elementos de construcción, equipos y herramientas, de acuerdo a trazados establecidos, planos estructurales."
     },
     {
       "codigo": "OA 5",
@@ -44,7 +32,19 @@
     },
     {
       "codigo": "OA 6",
-      "descripcion": "Utilizar y realizar mantenimiento básico de equipos, herramientas y maquinarias de la especialidad, de acuerdo a los manuales de 36 ESPECIALIDAD CONSTRUCCIÓN MENCIÓN EDIFICACIÓN de construcción, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+      "descripcion": "Utilizar y realizar mantenimiento básico de equipos, herramientas y maquinarias de la especialidad, de acuerdo a los manuales de funcionamiento de los fabricantes."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Preparar muestras de hormigón, suelos y materiales, así como los equipos e instrumentos de laboratorio necesarios para el análisis de la calidad de los productos finales e intermedios, de acuerdo a especificaciones técnicas."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Llevar registros de información acerca de materiales, stocks, horas de equipos y otros elementos de la obra necesarios para el control de gestión, de acuerdo a formatos y procedimientos establecidos."
+    },
+    {
+      "codigo": "OA 9",
+      "descripcion": "Leer y aplicar normas y simbología de seguridad y prevención de riesgos relacionados con las diversas faenas que realizan, así como resguardar la normativa ambiental."
     }
   ],
   "nota": "Los OA del perfil de egreso son terminales del ciclo 3°-4° medio. La distribución anual por módulos debe seguir el Programa de Estudio oficial de la especialidad."

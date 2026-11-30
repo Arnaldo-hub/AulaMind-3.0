@@ -26,5 +26,47 @@
     }
   ],
   "estructura_aulamind": "modalidad > sector > especialidad > curso > módulos",
-  "estado_validacion": "Estructura preparada para auditoría final contra Programa de Estudio oficial antes del consolidado definitivo."
+  "estado_validacion": "Estructura preparada para auditoría final contra Programa de Estudio oficial antes del consolidado definitivo.",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Realizar los manejos culturales, nutricionales, sanitarios y ambientales para reproducir y propagar especies forestales en viveros, controlando luminosidad, temperatura y humedad necesarias para cada especie y estado fenológico, resguardando el cumplimiento de la legislación vigente de seguridad laboral y medioambiental."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Leer y utilizar información de instrumental analítico, sistemas de medidas de uso forestal y sistemas de información geográfica y posicionamiento global, para dimensionar terrenos, árboles individuales, plantaciones forestales y bosque nativos."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Realizar manejos culturales de bosque nativo y plantaciones forestales con propósitos productivos y de preservación, según especie, resguardando la regeneración, recuperación y protección del suelo, y el cumplimiento de la legislación vigente de seguridad laboral y medioambiental."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Intervenir un rodal, según plan de manejo, aplicando técnicas de volteo, desrame, madereo y carguío, utilizando las máquinas, equipos y herramientas apropiados, resguardando el cumplimiento de la legislación vigente de seguridad laboral y medioambiental."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Aplicar técnicas para el control de patógenos, a través de métodos preventivos y curativos, tanto químicos como orgánicos y biológicos, de acuerdo a las necesidades de las especies, modalidades y destinos de la producción, cautelando la legislación sanitaria, ambiental y laboral vigente."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Prevenir y combatir incendios forestales, aplicando planes previamente diseñados, utilizando estrategias de trabajo en equipo, herramientas de combate, equipos de protección personal y equipos de comunicación adecuados, según las características del incendio, del terreno, del clima, resguardando la seguridad propia y de las demás personas."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Realizar mantenimiento básico de máquinas y herramientas de uso en actividades forestales, según especificaciones técnicas del fabricante, aplicando las normas de seguridad recomendadas para su manipulación."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Utilizar máquinas y herramientas de uso en actividades forestales, según especificaciones técnicas del fabricante, aplicando las normas de seguridad recomendadas para su manipulación, resguardando el cumplimiento de la legislación vigente de seguridad laboral y medioambiental."
+    },
+    {
+      "codigo": "OA 9",
+      "descripcion": "Registrar el manejo productivo y la producción forestal en forma digital para el control de gestión de la producción, utilizando formatos establecidos en el sector."
+    },
+    {
+      "codigo": "OA 10",
+      "descripcion": "Aplicar criterios de protección ambiental y desarrollo sustentable en las actividades de producción y preservación forestal para la mantención y desarrollo del patrimonio natural y cultural del país, resguardando el cumplimiento de la legislación vigente."
+    }
+  ]
 }

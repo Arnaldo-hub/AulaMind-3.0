@@ -6,35 +6,35 @@
   "oa_perfil_egreso": [
     {
       "codigo": "OA 1",
-      "descripcion": "Leer y utilizar especificaciones técnicas, planos, diagramas y proyectos de instalaciones eléctricas."
+      "descripcion": "Leer y utilizar especificaciones técnicas, planos, diagramas y proyectos de instalación eléctricos."
     },
     {
       "codigo": "OA 2",
-      "descripcion": "Dibujar circuitos eléctricos mediante software CAD, considerando simbología y normativa aplicable."
+      "descripcion": "Dibujar circuitos eléctricos con software de CAD en planos de plantas libres, aplicando la normativa eléctrica vigente."
     },
     {
       "codigo": "OA 3",
-      "descripcion": "Ejecutar instalaciones de alumbrado, fuerza y calefacción de acuerdo con planos, especificaciones técnicas y normativa."
+      "descripcion": "Ejecutar instalaciones de alumbrado en baja tensión con un máximo de 10 kW de potencia instalada total, sin alimentadores, aplicando la normativa eléctrica vigente, de acuerdo a los planos, a la memoria de cálculo y a los presupuestos con cubicación de materiales y mano de obra."
     },
     {
       "codigo": "OA 4",
-      "descripcion": "Ejecutar instalaciones de sistemas de control eléctrico industrial y automatización básica."
+      "descripcion": "Ejecutar instalaciones de calefacción y fuerza motriz en baja tensión, con un máximo de 5 kW de potencia total instalada, sin alimentadores, aplicando la normativa eléctrica vigente, de acuerdo a los planos, a la memoria de cálculo y a los presupuestos con cubicación de materiales y mano de obra."
     },
     {
       "codigo": "OA 5",
-      "descripcion": "Programar y utilizar controladores y dispositivos de automatización en aplicaciones eléctricas."
+      "descripcion": "Cubicar materiales e insumos para instalaciones eléctricas de baja tensión, de acuerdo a los planos y a las especificaciones técnicas y aplicando los principios matemáticos que correspondan."
     },
     {
       "codigo": "OA 6",
-      "descripcion": "Mantener y reparar instalaciones, máquinas y equipos eléctricos, aplicando procedimientos de diagnóstico y seguridad."
+      "descripcion": "Mantener y reemplazar componentes, equipos y sistemas eléctricos monofásicos y trifásicos, utilizando las herramientas, los instrumentos y los insumos apropiados, considerando las pautas de mantenimiento, los procedimientos, las especificaciones técnicas, las recomendaciones de los fabricantes, la normativa y los estándares de seguridad."
     },
     {
       "codigo": "OA 7",
-      "descripcion": "Montar y mantener sistemas eléctricos de potencia, protección y distribución conforme a especificaciones técnicas."
+      "descripcion": "Ejecutar sistemas de control, fuerza y protecciones eléctricas de máquinas, equipos e instalaciones eléctricas según los requerimientos del proyecto y las especificaciones del fabricante, respetando la normativa eléctrica y de control del medio ambiente vigente."
     },
     {
       "codigo": "OA 8",
-      "descripcion": "Modificar y actualizar instalaciones eléctricas, respetando normativa, seguridad y requerimientos técnicos."
+      "descripcion": "Modificar programas y parámetros en equipos y sistemas eléctricos y electrónicos, utilizados en control de procesos, según los requerimientos operacionales del equipo o de la planta y la normativa eléctrica vigente."
     }
   ],
   "modulos": [

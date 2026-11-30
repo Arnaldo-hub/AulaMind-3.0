@@ -7,39 +7,39 @@
   "oa_perfil_egreso": [
     {
       "codigo": "OA 1",
-      "descripcion_resumida": "Interpretación de planos de cañerías y ductos"
+      "descripcion": "Leer y utilizar planos de redes de cañería y redes de ductos, simbología y especificaciones técnicas de proyectos de refrigeración y climatización, verificando su adecuación a las condiciones reales de la obra que facilitarían u obstaculizarían la realización del proyecto."
     },
     {
       "codigo": "OA 2",
-      "descripcion_resumida": "Cubicación de elementos y materiales"
+      "descripcion": "Cubicar elementos y materiales, de acuerdo a volúmenes y superficies, para la elaboración de proyectos de refrigeración, climatización, calefacción y ventilación, utilizando programas computacionales apropiados."
     },
     {
       "codigo": "OA 3",
-      "descripcion_resumida": "Medición y control de magnitudes del proyecto"
+      "descripcion": "Realizar mediciones y controles de verificación de distintas magnitudes relacionadas con el proyecto, de acuerdo a las especificaciones técnicas, normas de seguridad, prevención de riesgos y protección del medio ambiente."
     },
     {
       "codigo": "OA 4",
-      "descripcion_resumida": "Armado, instalación y aislación de ductos y cañerías"
+      "descripcion": "Armar, instalar y aislar redes de ductos y cañerías para el flujo de refrigerantes, aire, agua y fluidos especiales para los sistemas de refrigeración, ventilación, climatización y calefacción, realizando uniones soldadas que aseguren la hermeticidad, de acuerdo a la Norma chilena NCh3241 de Buenas Prácticas."
     },
     {
       "codigo": "OA 5",
-      "descripcion_resumida": "Instalación de equipos, componentes y controles"
+      "descripcion": "Instalar equipos y componentes de sistemas de refrigeración, calefacción, climatización y ventilación de energías diversas, incluidos los dispositivos electrónicos de control automático, de acuerdo a las especificaciones técnicas del proyecto y las orientaciones del profesional encargado, considerando la Norma Chilena NCh3241 de Buenas Prácticas."
     },
     {
       "codigo": "OA 6",
-      "descripcion_resumida": "Carga de fluidos y puesta en marcha de sistemas"
+      "descripcion": "Cargar fluidos y poner en marcha sistemas de refrigeración, climatización, calefacción y ventilación considerando las presiones y fuerzas indicadas por los fabricantes, el uso de refrigerantes amigables con el medio ambiente y la Norma Chilena NCh3241 de Buenas Prácticas."
     },
     {
       "codigo": "OA 7",
-      "descripcion_resumida": "Inspección y diagnóstico de fallas"
+      "descripcion": "Inspeccionar y diagnosticar fallas del funcionamiento de los sistemas de refrigeración, climatización, calefacción y ventilación, respecto de las especificaciones técnicas del fabricante."
     },
     {
       "codigo": "OA 8",
-      "descripcion_resumida": "Mantenimiento preventivo y correctivo"
+      "descripcion": "Realizar el mantenimiento preventivo y correctivo de los sistemas de refrigeración, climatización, calefacción y ventilación, considerando los parámetros establecidos en los manuales de fabricación."
     },
     {
       "codigo": "OA 9",
-      "descripcion_resumida": "Recuperación, reciclaje y almacenamiento de refrigerantes"
+      "descripcion": "Recuperar, reciclar y almacenar refrigerantes de los sistemas de refrigeración y climatización, utilizando las herramientas y equipos apropiados para una manipulación adecuada y segura, con los contenedores aprobados para la operación, de acuerdo a la Norma Chilena NCh3241 de Buenas Prácticas."
     }
   ],
   "estado_modulos": "PENDIENTE DE EXTRACCIÓN EXACTA DESDE PROGRAMA DE ESTUDIO; no se inventan módulos ni distribución anual"

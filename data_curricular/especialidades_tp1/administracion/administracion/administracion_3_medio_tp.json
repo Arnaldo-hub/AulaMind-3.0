@@ -48,5 +48,31 @@
         "OA 6"
       ]
     }
+  ],
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Leer y utilizar información contable básica acerca de la marcha de la empresa, incluida información sobre importaciones y/o exportaciones, de acuerdo a las normas internacionales de contabilidad (NIC) y de información financiera (NIIF) y a la legislación tributaria vigente."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Elaborar un programa de actividades operativas de un departamento o área de una empresa, de acuerdo a orientaciones de la jefatura y/o del plan estratégico de gestión, considerando recursos humanos, insumos, equipamiento, distribución temporal y proyección de resultados."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Hacer seguimiento y elaborar informes del desarrollo de un programa operativo de un departamento o área de una empresa, sobre la base de evidencias, aplicando técnicas apropiadas, considerando todos los elementos del programa."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Atender a clientes internos y externos de la empresa, de acuerdo a sus necesidades y demandas, aplicando técnicas de relaciones públicas, de comunicación oral y escrita, en forma presencial o a distancia, vía teléfono, fax, correo electrónico u otro medio."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Organizar y ordenar el lugar de trabajo, de acuerdo a técnicas y procedimientos que permitan disponer y recuperar información u objetos de manera oportuna para el desarrollo de las tareas."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Utilizar los equipos y herramientas tecnológicas utilizadas en la gestión administrativa, considerando un uso eficiente de la energía, de los materiales y de los insumos."
+    }
   ]
 }
