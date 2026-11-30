@@ -6,7 +6,79 @@
   "asignatura": "Interpretación y creación en teatro",
   "curso": "3° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Experimentar con los elementos y recursos del lenguaje teatral (personajes, estructura dramática, conflicto, puesta en escena, espacio, entre otros), aplicándolos en la escenificación e interpretación de propósitos expresivos personales y colectivos."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Expresar emociones y temas de su interés, basados en diversas fuentes de inspiración (relatos, imágenes, sonidos, textos dramáticos, elementos culturales, entre otros) a través del gesto, la voz y recursos de la puesta en escena (utilización del espacio escénico, vestuario, escenografía, iluminación, sonido, recursos multimediales, entre otros)."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Crear o adaptar obras teatrales de diferentes estilos, aplicando elementos y recursos del lenguaje teatral, la experimentación con recursos de la puesta en escena y la investigación de referentes o textos dramáticos nacionales e internacionales."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Diseñar y gestionar, personal o colectivamente, montajes de obras y proyectos teatrales para públicos específicos, para comunicar propósitos, aspectos del proceso y resultados de sus creaciones e interpretaciones teatrales, empleando diversidad de medios, recursos y tecnologías tradicionales y emergentes."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Analizar estéticamente obras teatrales de diferentes épocas y procedencia, relacionando tratamiento del lenguaje teatral, criterios técnicos e interpretativos, propuesta dramatúrgica, elementos de la puesta en escena y contextos."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Argumentar juicios estéticos de obras y manifestaciones teatrales de diferentes épocas y procedencias, a partir de análisis estéticos y apreciaciones personales."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Evaluar críticamente procesos y resultados de obras teatrales, tanto propios como de sus pares, considerando relaciones entre propósitos expresivos, aspectos estéticos, y decisiones tomadas durante el proceso."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Relacionar, a partir de investigaciones, las habilidades y conocimientos de la asignatura con diferentes contextos laborales, profesionales y de desarrollo personal."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Experimentar con los elementos y recursos del lenguaje teatral (personajes, estructura dramática, conflicto, puesta en escena, espacio, entre otros), aplicándolos en la escenificación e interpretación de propósitos expresivos personales y colectivos."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Expresar emociones y temas de su interés, basados en diversas fuentes de inspiración (relatos, imágenes, sonidos, textos dramáticos, elementos culturales, entre otros) a través del gesto, la voz y recursos de la puesta en escena (utilización del espacio escénico, vestuario, escenografía, iluminación, sonido, recursos multimediales, entre otros)."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Crear o adaptar obras teatrales de diferentes estilos, aplicando elementos y recursos del lenguaje teatral, la experimentación con recursos de la puesta en escena y la investigación de referentes o textos dramáticos nacionales e internacionales."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Diseñar y gestionar, personal o colectivamente, montajes de obras y proyectos teatrales para públicos específicos, para comunicar propósitos, aspectos del proceso y resultados de sus creaciones e interpretaciones teatrales, empleando diversidad de medios, recursos y tecnologías tradicionales y emergentes."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Analizar estéticamente obras teatrales de diferentes épocas y procedencia, relacionando tratamiento del lenguaje teatral, criterios técnicos e interpretativos, propuesta dramatúrgica, elementos de la puesta en escena y contextos."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Argumentar juicios estéticos de obras y manifestaciones teatrales de diferentes épocas y procedencias, a partir de análisis estéticos y apreciaciones personales."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Evaluar críticamente procesos y resultados de obras teatrales, tanto propios como de sus pares, considerando relaciones entre propósitos expresivos, aspectos estéticos, y decisiones tomadas durante el proceso."
+        },
+        {
+          "codigo": "OA 8",
+          "descripcion": "Relacionar, a partir de investigaciones, las habilidades y conocimientos de la asignatura con diferentes contextos laborales, profesionales y de desarrollo personal."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Interpretación y Creación en Teatro 3° y 4° Medio.pdf"
 }
