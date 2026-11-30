@@ -6,7 +6,71 @@
   "asignatura": "Interpretación musical",
   "curso": "4° medio HC",
   "cobertura_curricular": "3° y 4° medio HC",
-  "oa": [],
-  "unidades": [],
-  "estado_curricular": "PENDIENTE DE CARGA OFICIAL; estructura conservada sin contenido inventado"
+  "oa": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Innovar al resolver desafíos de la interpretación musical, considerando procedimientos expresivos (fraseo, ritmo, armonía, otros), aspectos de la ejecución y la evaluación crítica personal y de otros."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Crear proyectos de interpretación musical que respondan a intereses personales o grupales, basados en la investigación con recursos y procedimientos expresivos y técnicos, características de estilo y referentes de la interpretación vocal e instrumental nacionales e internacionales."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Diseñar y gestionar presentaciones a públicos específicos para comunicar propósitos, aspectos del proceso de interpretación y ejecución, y resultados de proyectos de interpretación musical, empleando diversidad de medios, recursos y tecnologías tradicionales y emergentes."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Analizar estéticamente obras musicales de diferentes épocas y procedencias, relacionando elementos del lenguaje musical, procedimientos, técnicas y recursos de la producción musical, y aspectos contextuales."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Argumentar juicios críticos de obras y manifestaciones musicales de diferentes épocas y procedencias, a partir de análisis estéticos y apreciaciones personales."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Evaluar críticamente procesos y resultados de trabajos de interpretación musical personales y de sus pares, considerando propósitos expresivos y aspectos estéticos, y decisiones tomadas durante el proceso."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Relacionar, a partir de investigaciones, las habilidades y conocimientos de la asignatura con diferentes contextos laborales, profesionales y de desarrollo personal."
+    }
+  ],
+  "unidades": [
+    {
+      "nombre": "Objetivos de Aprendizaje",
+      "oa": [
+        {
+          "codigo": "OA 1",
+          "descripcion": "Innovar al resolver desafíos de la interpretación musical, considerando procedimientos expresivos (fraseo, ritmo, armonía, otros), aspectos de la ejecución y la evaluación crítica personal y de otros."
+        },
+        {
+          "codigo": "OA 2",
+          "descripcion": "Crear proyectos de interpretación musical que respondan a intereses personales o grupales, basados en la investigación con recursos y procedimientos expresivos y técnicos, características de estilo y referentes de la interpretación vocal e instrumental nacionales e internacionales."
+        },
+        {
+          "codigo": "OA 3",
+          "descripcion": "Diseñar y gestionar presentaciones a públicos específicos para comunicar propósitos, aspectos del proceso de interpretación y ejecución, y resultados de proyectos de interpretación musical, empleando diversidad de medios, recursos y tecnologías tradicionales y emergentes."
+        },
+        {
+          "codigo": "OA 4",
+          "descripcion": "Analizar estéticamente obras musicales de diferentes épocas y procedencias, relacionando elementos del lenguaje musical, procedimientos, técnicas y recursos de la producción musical, y aspectos contextuales."
+        },
+        {
+          "codigo": "OA 5",
+          "descripcion": "Argumentar juicios críticos de obras y manifestaciones musicales de diferentes épocas y procedencias, a partir de análisis estéticos y apreciaciones personales."
+        },
+        {
+          "codigo": "OA 6",
+          "descripcion": "Evaluar críticamente procesos y resultados de trabajos de interpretación musical personales y de sus pares, considerando propósitos expresivos y aspectos estéticos, y decisiones tomadas durante el proceso."
+        },
+        {
+          "codigo": "OA 7",
+          "descripcion": "Relacionar, a partir de investigaciones, las habilidades y conocimientos de la asignatura con diferentes contextos laborales, profesionales y de desarrollo personal."
+        }
+      ]
+    }
+  ],
+  "estado_curricular": "CONTENIDO CARGADO — OA oficiales del ciclo 3° y 4° medio",
+  "fuente_documento": "Interpretación Musical 3° y 4° Medio.pdf"
 }
