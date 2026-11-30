@@ -47,5 +47,35 @@
       ]
     }
   ],
-  "mencion": "Pecuaria"
+  "mencion": "Pecuaria",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Vigilar y mantener las condiciones físicas de los entornos naturales y artificiales de los planteles pecuarios, de acuerdo a parámetros establecidos y a las normas sanitarias vigentes."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Aplicar técnicas de contención, sujeción, conducción y transporte de animales para su manejo, según especie, sexo, edad de los animales y naturaleza de las labores a realizar."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Aplicar técnicas de reproducción animal, tales como sincronización, detección o inducción de celo, asistencia a la monta, inseminación artificial, control del estado gestacional, en simulación o ambiente real, según especie, objetivos de producción y procedimientos establecidos."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar labores de producción lechera, aplicando técnicas, equipos e instrumentos adecuados para maximizar la productividad del plantel, siguiendo los parámetros establecidos."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Aplicar planes sanitarios y de bienestar animal en una explotación pecuaria, durante las diversas etapas del ciclo vital, mediante acciones y condiciones preventivas, y tratamientos curativos sencillos que no implican cirugía."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Aplicar técnicas de cultivo y conservación de forrajes para su uso en alimentación animal."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Verificar el funcionamiento de máquinas, equipos e instrumentos utilizados en la producción pecuaria."
+    }
+  ]
 }

@@ -38,5 +38,27 @@
       ]
     }
   ],
-  "mencion": "Pastelería y Repostería"
+  "mencion": "Pastelería y Repostería",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Elaborar masas y pastas para la obtención de productos de pastelería–repostería básicos, de acuerdo a lo establecido en la formulación de recetas."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Elaborar diferentes tipos de dulces, cremas y glaseados para componer y/o decorar productos de pastelería y repostería, de acuerdo a recetas."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Preparar y armar una variedad de tortas, pasteles y postres de consumo habitual, de acuerdo a los gustos y costumbres culinarias de diversas zonas del país, cumpliendo especificaciones y estándares de calidad."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Manejar máquinas, equipos e instrumental para la elaboración de pastelería y repostería básica, para llevar a cabo las actividades de preparación, montaje y decoración de los productos de pastelería y repostería."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Introducir variaciones en las recetas de productos de pastelería y repostería y/o en la manera de servirlos, buscando mejorar sabores y texturas para adaptarlas al gusto de una demanda diversa."
+    }
+  ]
 }

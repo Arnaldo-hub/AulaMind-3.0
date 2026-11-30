@@ -39,5 +39,27 @@
       ]
     }
   ],
-  "mencion": "Cocina"
+  "mencion": "Cocina",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Preparar una variedad de platos de cocina básica, de preparación rápida y lenta, de acuerdo a los gustos y costumbres culinarias de diversas zonas del país, así como de requerimientos de alimentación saludable, cumpliendo estándares de calidad."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Preparar productos gastronómicos básicos de cocina internacional, de países como Perú, México, China, Francia, Italia, entre otros, cumpliendo especificaciones y estándares de calidad."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Preparar diversos cocteles de consumo habitual con bebidas alcohólicas y no alcohólicas, de acuerdo a recetas nacionales e internacionales."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Introducir variaciones en las recetas de productos gastronómicos de la cocina básica y/o en la manera de servirlos, buscando mejorar sabores y texturas para adaptarlas al gusto de una demanda diversa."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Elaborar cartas y menú para servicios y establecimientos de consumo frecuente o masivo, que consideren la estación del año, el tipo de cliente y sus requerimientos nutricionales, la disponibilidad de los insumos."
+    }
+  ]
 }

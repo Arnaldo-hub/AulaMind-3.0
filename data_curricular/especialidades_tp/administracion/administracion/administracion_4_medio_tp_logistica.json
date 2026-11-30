@@ -40,5 +40,27 @@
         "OA 5"
       ]
     }
+  ],
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Controlar la entrada y salida de productos, revisando el stock disponible y confirmando la recepción y despacho de manera computacional y/o manual, utilizando instrumentos de registro apropiados y la normativa vigente."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Controlar las operaciones de almacenamiento y manejo de existencias de acuerdo a métodos establecidos, detectando el estado cualitativo y cuantitativo de los productos, asignando ubicaciones y sistemas de localización inmediata, de manera manual y digital."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Cubicar los productos, materiales e insumos que requieren almacenaje y los espacios de bodegaje, para lograr una disposición eficiente de los primeros y la optimización de los segundos."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Informar y comunicar datos de almacenaje y de entrada y salida de productos, mediante diversos sistemas, tales como radiofrecuencia y computación."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Prevenir riesgos de accidentes laborales, mediante la aplicación de normas básicas de seguridad en zonas de almacenamiento y distribución, y el reconocimiento de la rotulación internacional de sustancias peligrosas."
+    }
   ]
 }

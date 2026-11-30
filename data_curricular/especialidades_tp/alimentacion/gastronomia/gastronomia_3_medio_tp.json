@@ -43,5 +43,39 @@
       ]
     }
   ],
-  "plan": "Módulos comunes de la especialidad"
+  "plan": "Módulos comunes de la especialidad",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Solicitar, recepcionar, almacenar y rotular materias primas, insumos y materiales, aplicando los procedimientos establecidos y sistemas digitales y manuales de inventario para responder a los requerimientos de los servicios gastronómicos."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Higienizar y limpiar las materias primas, insumos, utensilios, equipos e infraestructura, utilizando productos químicos autorizados y cumpliendo con la normativa sanitaria vigente."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Elaborar productos de baja complejidad gastronómica utilizando equipos y utensilios para procesar las materias primas e insumos requeridos."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ordenar, organizar y disponer los productos intermedios, insumos, equipos y utensilios, de acuerdo con sus características organolépticas, al proceso de elaboración gastronómica y a las normativas de higiene e inocuidad."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Elaborar alimentos de baja complejidad considerando productos o técnicas base de acuerdo a lo indicado en la ficha técnica y/o en las instrucciones de la jefatura de cocina, aplicando técnicas de corte, y cocción, utilizando equipos, y utensilios, controlando los parámetros de temperatura y humedad mediante instrumentos apropiados."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Monitorear el estado de materias primas, insumos y productos intermedios y finales, apoyándose en análisis físico-químicos, microbiológicos y sensoriales básicos de los mismos, y aplicando técnicas y procedimientos de aseguramiento de calidad que permitan cumplir con los estándares de calidad e inocuidad establecidos, conforme a la normativa vigente."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Armar, decorar y presentar distintos tipos de productos gastronómicos, utilizando técnicas culinarias básicas para servirlos, de acuerdo con las indicaciones de recetas, protocolo y tipo de servicio solicitado."
+    },
+    {
+      "codigo": "OA 8",
+      "descripcion": "Disponer los implementos, ornamentos y utensilios en comedores, bares y salones, de acuerdo con las características del evento o servicio a entregar, aplicando principios estéticos, de higiene y de calidad."
+    }
+  ]
 }

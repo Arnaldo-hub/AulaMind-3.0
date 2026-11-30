@@ -38,5 +38,23 @@
         "OA 4"
       ]
     }
+  ],
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Realizar llenado y tramitación de contratos de trabajo, remuneraciones y finiquito, de acuerdo a la legislación vigente y a las normas internacionales de contabilidad (NIC)."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Calcular remuneraciones y finiquitos, obligaciones tributarias y previsionales del personal de una empresa, de acuerdo a los contratos de trabajo, la legislación vigente y las NIC."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Ingresar, archivar y presentar información sobre bienestar y desarrollo de las personas, ascensos, promociones, transferencias, capacitación, desempeños, evaluaciones, entre otros, para la toma de decisiones de las jefaturas."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar tareas sistemáticas de descripción de cargos, de reclutamiento e inducción básica de personal, de acuerdo a las necesidades de una empresa, a los procedimientos establecidos y a la normativa vigente."
+    }
   ]
 }

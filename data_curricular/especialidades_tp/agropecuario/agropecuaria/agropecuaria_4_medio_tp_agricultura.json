@@ -39,5 +39,27 @@
       ]
     }
   ],
-  "mencion": "Agricultura"
+  "mencion": "Agricultura",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Aplicar técnicas de cultivo de especies vegetales (hortícolas, frutales, cereales, cultivos industriales), al aire libre y en ambientes forzados, utilizando maquinaria, herramientas e instrumental, de acuerdo a las características fisiológicas de los cultivos, propósitos productivos, sistema de producción, características del terreno y del ecosistema, según la legislación vigente."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Podar, ralear y conducir frutales para optimizar la producción, utilizando equipos y herramientas, de acuerdo a las características de las especies, propósitos productivos, sistemas de producción, características del terreno y clima."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Ejecutar prácticas de postcosecha, dirigidas al fruto y al predio, a fin de resguardar la calidad del producto y sustentabilidad del predio."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar labores de acopio, clasificación y guarda de productos agrícolas diversos, de acuerdo a sus características fisiológicas y a sus destinos en el corto, mediano y largo plazo."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Ejecutar acciones de mantenimiento preventivo y correctivo básico de la maquinaria, equipos e implementos agrícolas."
+    }
+  ]
 }

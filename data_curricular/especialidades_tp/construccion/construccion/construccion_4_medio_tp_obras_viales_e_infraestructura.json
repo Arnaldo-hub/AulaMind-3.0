@@ -29,5 +29,35 @@
       "nombre": "Empleabilidad y emprendimiento"
     }
   ],
-  "mencion": "Obras Viales e Infraestructura"
+  "mencion": "Obras Viales e Infraestructura",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Interpretar planos, especificaciones técnicas y ensayos de laboratorio para verificar el cumplimiento de los estándares de calidad exigidos."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Verificar las distintas partidas de proyectos viales de mediana envergadura, de acuerdo a los planos y especificaciones técnicas."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Controlar el movimiento de tierra realizado por máquinas, equipos y herramientas utilizados en el despeje de franjas, cortes y terraplenes en obras de mediana envergadura, de acuerdo a los planos, especificaciones técnicas y regulaciones vigentes."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Verificar las faenas de construcción y colocación de saneamientos, muros de contención, defensas fluviales y de talud en las vías, en obras de mediana envergadura, de acuerdo a planos y especificaciones técnicas, usando instrumental adecuado, considerando el uso de materiales, máquinas, equipos y herramientas apropiados."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Verificar las faenas de producción, transporte, colocación y compactación en obras de mediana envergadura, de acuerdo al trazado y especificaciones técnicas, considerando el uso de materiales, maquinarias, equipos, instrumentos y herramientas apropiados."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Resguardar la seguridad en la vía y el lugar de trabajo mediante la instalación de señalizaciones y dispositivos de seguridad, de acuerdo al manual de carretera, planos de la obra y normas de seguridad, prevención de riesgos y medioambiente."
+    },
+    {
+      "codigo": "OA 7",
+      "descripcion": "Ejecutar tareas propias del programa de conservación y mantenimiento de obras viales de mediana envergadura, tales como toma de muestra a las carpetas de rodado, verificación de desplazamientos de muros, defensas, cortes y terraplenes, según especificaciones técnicas, el manual de carretera, las normas del Laboratorio Nacional de Vialidad y las normas medioambientales."
+    }
+  ]
 }

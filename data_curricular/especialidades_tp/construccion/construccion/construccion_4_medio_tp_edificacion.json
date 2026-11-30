@@ -25,5 +25,27 @@
       "nombre": "Emprendimiento y empleabilidad"
     }
   ],
-  "mencion": "Edificación"
+  "mencion": "Edificación",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Ejecutar obras de enfierradura para elementos estructurales, fundaciones, sobrecimientos, pilares, cadenas, vigas, losas y muros, de acuerdo a especificaciones técnicas y planos de construcción, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Ejecutar obras de hormigón para fundaciones, sobrecimientos, pilares, vigas, cadenas, losas, muros, con hormigón preparado en obra y premezclado, de acuerdo a especificaciones técnicas y los planos de estructura, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Preparar hormigón en obra, controlando la calidad, el compactado y el curado, de acuerdo al principio de resistencia de los materiales y normas constructivas."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar obras de albañilería estructural y no estructural, aplicando dosificaciones para morteros, de acuerdo a planos de construcción y especificaciones técnicas, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Elaborar e instalar moldajes de madera e industrializados, tabiquería y techumbres, de acuerdo a especificaciones técnicas y planos estructurales, utilizando maquinaria, herramientas e instrumentos de medida adecuados."
+    }
+  ]
 }

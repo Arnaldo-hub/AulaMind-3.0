@@ -25,5 +25,31 @@
       "nombre": "Emprendimiento y empleabilidad"
     }
   ],
-  "mencion": "Terminaciones de la Construcción"
+  "mencion": "Terminaciones de la Construcción",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Impermeabilizar y aislar superficies de muros, tabiques, pisos, cielos y techumbres, utilizando los materiales, equipos y herramientas apropiados, respetando las indicaciones de los fabricantes de productos."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Armar e instalar muebles de cocina, closets y baños, tabiques, hojas de puertas y ventanas, utilizando las herramientas y equipos apropiados, de acuerdo a trazados, planos de detalles y especificaciones técnicas."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Revestir superficies de pisos, muros y cielos con diferentes productos, adhesivos y técnicas constructivas, utilizando herramientas y equipos apropiados, de acuerdo a las características del proyecto arquitectónico, verificando medidas, horizontalidad y verticalidad."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Instalar protecciones hídricas y cubiertas de diferentes materiales, facilitando la evacuación de las aguas lluvias, de acuerdo a las indicaciones de los fabricantes de los productos."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Instalar puertas y ventanas, con su quincallería y vidrios, utilizando las herramientas y equipos apropiados, de acuerdo a trazados, planos de detalles y especificaciones técnicas."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Pintar y colocar papeles en muros y cielos, considerando las características de las superficies y de los materiales a utilizar, de acuerdo a las especificidades del proyecto."
+    }
+  ]
 }

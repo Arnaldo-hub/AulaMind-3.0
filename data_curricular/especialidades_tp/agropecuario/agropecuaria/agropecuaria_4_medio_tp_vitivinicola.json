@@ -46,5 +46,31 @@
       ]
     }
   ],
-  "mencion": "Vitivinícola"
+  "mencion": "Vitivinícola",
+  "oa_perfil_egreso": [
+    {
+      "codigo": "OA 1",
+      "descripcion": "Vigilar y mantener en buen estado los cultivos de vides destinadas a la vinificación, aplicando técnicas adecuadas de manejo cultural."
+    },
+    {
+      "codigo": "OA 2",
+      "descripcion": "Ejecutar procedimientos de cosecha, transporte y acondicionamiento de la uva para realizar el proceso de molienda de acuerdo a las buenas prácticas de manufactura para el proceso de vinificación."
+    },
+    {
+      "codigo": "OA 3",
+      "descripcion": "Realizar descubes, trasiegos y tratamientos enológicos en los distintos procesos de producción del vino, utilizando equipos e instrumentos adecuados."
+    },
+    {
+      "codigo": "OA 4",
+      "descripcion": "Ejecutar labores de envasado del vino, etiquetado y sellado de los envases, de acuerdo a la normativa de higiene y calidad."
+    },
+    {
+      "codigo": "OA 5",
+      "descripcion": "Ejecutar procedimientos técnicos de bodegaje y almacenamiento del vino envasado, bajo las condiciones ambientales requeridas."
+    },
+    {
+      "codigo": "OA 6",
+      "descripcion": "Verificar el funcionamiento de la maquinaria, equipos, instrumentos y utensilios utilizados en el proceso de vinificación, asegurando su disponibilidad para la continuidad del proceso productivo, de acuerdo a los procedimientos establecidos."
+    }
+  ]
 }
