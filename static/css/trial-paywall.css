@@ -1,0 +1,148 @@
+/* Aviso comercial de suscripción: no es un error de funcionamiento. */
+.am-paywall[hidden] {
+    display: none;
+}
+
+.am-paywall {
+    position: fixed;
+    inset: 0;
+    z-index: 100000; /* Por encima de los loaders heredados de generación. */
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: rgba(15, 23, 42, 0.58);
+}
+
+.am-paywall__dialog {
+    position: relative;
+    width: min(820px, 100%);
+    max-height: calc(100dvh - 48px);
+    overflow: auto;
+    background: #fffdf8;
+    border: 1px solid #dbe4f0;
+    border-radius: 20px;
+    box-shadow: 0 24px 70px rgba(15, 23, 42, 0.28);
+}
+
+.am-paywall__content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 42px 46px;
+}
+
+.am-paywall__icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    background: #e8f0ff;
+    color: #245fc7;
+    font-size: 27px;
+}
+
+.am-paywall__message {
+    flex: 1 1 auto;
+    margin: 0;
+    color: #16243d;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.am-paywall__subscribe {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    min-height: 52px;
+    gap: 10px;
+    padding: 14px 24px;
+    border-radius: 12px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 160ms ease-out, transform 160ms ease-out;
+}
+
+.am-paywall__subscribe:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.am-paywall__subscribe:active {
+    background: #1e40af;
+    transform: translateY(0);
+}
+
+.am-paywall__subscribe:focus-visible,
+.am-paywall__close:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+.am-paywall__close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: #40506a;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.am-paywall__close:hover {
+    background: #edf2f8;
+    color: #16243d;
+}
+
+@media (max-width: 640px) {
+    .am-paywall {
+        padding: 16px;
+    }
+
+    .am-paywall__content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 56px 24px 28px;
+        text-align: center;
+    }
+
+    .am-paywall__icon {
+        margin: 0 auto;
+    }
+
+    .am-paywall__message {
+        font-size: 21px;
+    }
+
+    .am-paywall__subscribe {
+        width: 100%;
+        min-height: 52px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .am-paywall__subscribe {
+        transition: none;
+    }
+
+    .am-paywall__subscribe:hover {
+        transform: none;
+    }
+}

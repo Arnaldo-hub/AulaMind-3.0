@@ -213,6 +213,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const data = await response.json();
 
+        window.AulaMindPaywall?.throwIfPaywall(response, data);
+
         if(!response.ok){
 
             throw new Error(
@@ -541,6 +543,8 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         catch(error){
+
+            if (window.AulaMindPaywall?.isHandled(error)) return;
 
             showResult(
 

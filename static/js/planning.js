@@ -2108,6 +2108,11 @@ if (document.readyState === "loading") {
             );
 
 
+            if (window.AulaMindPaywall?.handleResponse(response, json)) {
+                return;
+            }
+
+
             if (
 
                 !response.ok ||

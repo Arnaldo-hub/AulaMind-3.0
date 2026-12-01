@@ -78,6 +78,7 @@ document.addEventListener("DOMContentLoaded", function() {
         var mergedHeaders = Object.assign({}, defaultHeaders, options.headers || {});
         var response = await fetch(url, Object.assign({}, options, { headers: mergedHeaders }));
         var data = await response.json();
+        window.AulaMindPaywall?.throwIfPaywall(response, data);
         if (!response.ok || data.success === false) {
             throw new Error(data.error || "Error del servidor.");
         }
@@ -196,6 +197,7 @@ document.addEventListener("DOMContentLoaded", function() {
             await loadExportLinks();
             await loadHistory();
         } catch (error) {
+            if (window.AulaMindPaywall?.isHandled(error)) return;
             showResult("ERROR\n\n" + error.message);
             showToast(error.message, "error");
         } finally {

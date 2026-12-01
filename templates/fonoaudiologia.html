@@ -453,6 +453,7 @@ document.getElementById('formInforme').addEventListener('submit', async (e) => {
         });
         const result = await res.json();
         hideLoader();
+        if (window.AulaMindPaywall?.handleResponse(res, result)) return;
         if (result.success) {
             currentDocumentId = result.document_id;
             document.getElementById('resultContent').textContent = result.content;
@@ -481,6 +482,7 @@ document.getElementById('formPlan').addEventListener('submit', async (e) => {
         });
         const result = await res.json();
         hideLoader();
+        if (window.AulaMindPaywall?.handleResponse(res, result)) return;
         if (result.success) {
             currentDocumentId = result.document_id;
             document.getElementById('resultContent').textContent = result.content;
@@ -511,6 +513,7 @@ document.getElementById('formConsejos').addEventListener('submit', async (e) => 
             body: JSON.stringify(data)
         });
         const result = await res.json();
+        if (window.AulaMindPaywall?.handleResponse(res, result)) return;
         if (result.success) {
             document.getElementById('consejosResult').innerHTML = '<div class="result-box">' + escapeHtml(result.content) + '</div>';
             showToast('Consejos generados');

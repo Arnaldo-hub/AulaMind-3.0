@@ -1,0 +1,62 @@
+AULAMIND 3.0 — AVISO DE TRIAL VENCIDO Y BOTÓN DE SUSCRIPCIÓN
+============================================================
+
+QUÉ CONTIENE
+------------
+12 archivos completos, ubicados en las mismas carpetas que utiliza el repositorio.
+No se incluye data_curricular ni se modifica ningún contenido curricular.
+No se incluyen bases de datos, variables de entorno, claves, usuarios ni pruebas locales.
+
+RESULTADO DEL AJUSTE
+--------------------
+Cuando el trial de 3 días está vencido y el docente intenta generar, la aplicación muestra:
+
+Tu trial de 3 días terminó. Suscríbete para seguir generando.
+
+El aviso ya no presenta ese estado como «Error».
+Incluye el botón «Suscribirse», que abre directamente la tarjeta del Plan Pro en Mi Plan.
+En computador, el mensaje y el botón aparecen uno al lado del otro.
+En teléfono, se ordenan verticalmente y el botón ocupa el ancho disponible.
+
+COBERTURA
+---------
+- Preparación de Clase.
+- Planificación MINEDUC.
+- Evaluaciones.
+- Guías.
+- Rúbricas.
+- PIE.
+- Fonoaudiología: informe, plan y consejos.
+- Respaldo común para las demás páginas que comparten el menú y reciben el mismo aviso 402.
+
+REVISIÓN LOCAL SUGERIDA
+-----------------------
+1. Descomprime este ZIP en una carpeta de revisión.
+2. Compara los 12 archivos con los de tu copia local del repositorio.
+3. Revisa especialmente:
+   - static/js/trial-paywall.js: texto, botón y comportamiento común.
+   - static/css/trial-paywall.css: tamaño y presentación.
+   - security/authorization.py: destino /plan/#plan-pro.
+   - templates/plan_status.html: identificador de la tarjeta Plan Pro.
+4. Cuando decidas publicarlo, reemplaza los archivos en las mismas rutas de tu copia de trabajo y sigue tu procedimiento habitual de GitHub y Render.
+5. Después del despliegue, recarga con Ctrl+F5 y prueba una generación con un trial vencido.
+
+VERIFICACIÓN REALIZADA ANTES DE EMPAQUETAR
+------------------------------------------
+- Sintaxis de Python y JavaScript: correcta.
+- Formulario real de Preparación de Clase con respuesta 402 y trial_expired simulado: correcto.
+- Texto exacto, sin «Error» visible: correcto.
+- Mensaje de 24 px en escritorio y 21 px en móvil: correcto.
+- Botón Suscribirse junto al mensaje en escritorio: correcto.
+- Enlace a /plan/#plan-pro y tarjeta Plan Pro visible: correcto.
+- Cierre con Escape y con el botón de cierre: correcto.
+- Navegación con Tab dentro del aviso y retorno del foco al botón Generar: correcto.
+- Aviso dentro de la pantalla móvil, sin salirse de los bordes: correcto.
+- Respaldo común comprobado también desde Mi Plan, sin el código específico de Planificación: correcto.
+
+IMPORTANTE
+----------
+La prueba fue local y utilizó una sesión ficticia y un trial vencido simulado.
+No se conectó a producción ni se utilizaron datos reales.
+No se subió nada a GitHub ni se desplegó en Render.
+El archivo SHA256SUMS.txt permite comprobar que los archivos no cambiaron después del empaquetado.

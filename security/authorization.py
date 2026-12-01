@@ -57,7 +57,7 @@ def subscription_required(view):
                 ),
                 "paywall": True,
                 "reason": result.get("reason"),
-                "plan_url": "/plan",
+                "plan_url": url_for("billing.status") + "#plan-pro",
             }), 402
 
         return view(*args, **kwargs)

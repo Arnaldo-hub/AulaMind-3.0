@@ -360,9 +360,10 @@ function generar() {
     })
     .then(r => r.text().then(t => {
         let d; try { d = JSON.parse(t); } catch (e) { d = { error: 'Respuesta inesperada del servidor (HTTP ' + r.status + ').' }; }
-        return { ok: r.ok, data: d };
+        return { ok: r.ok, status: r.status, data: d };
     }))
     .then(res => {
+        if (window.AulaMindPaywall?.handleResponse(res, res.data)) return;
         if (!res.ok || !res.data.success) { mostrarError(res.data.error || 'Error al generar.'); return; }
         ultimo = res.data;
         renderResultado(tipo, res.data.meta, res.data.plan);
