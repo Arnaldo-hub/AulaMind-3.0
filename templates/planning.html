@@ -11,7 +11,7 @@
 
     <title>
 
-        AulaMind Enterprise | Planificación IA
+        AulaMind Enterprise | Preparación de Clase
 
     </title>
 
@@ -134,13 +134,13 @@
 
                 <h1>
 
-                    Planificación IA
+                    Preparación de Clase con IA
 
                 </h1>
 
                 <p>
 
-                    Generador Inteligente de Planificaciones
+                    Generador inteligente de clases alineadas al Currículum Nacional
 
                 </p>
 
@@ -165,40 +165,6 @@
             </div>
 
         </header>
-
-        <!--==================================================
-        HERO
-        ==================================================-->
-
-        <section class="hero">
-
-            <div class="hero-left">
-
-                <h2>
-
-                    Planificación Inteligente con IA
-
-                </h2>
-
-                <p>
-
-                    Seleccione el curso,
-                    la asignatura,
-                    la unidad
-                    y los Objetivos de Aprendizaje
-                    para generar automáticamente una planificación alineada con el Currículum Nacional.
-
-                </p>
-
-            </div>
-
-            <div class="hero-right">
-
-                <i class="fa-solid fa-robot"></i>
-
-            </div>
-
-        </section>
 
         <!--==================================================
         FORMULARIO
@@ -403,166 +369,6 @@
 
                 </div>
 
-                <!--==========================================
-                PANEL CURRICULAR
-                ===========================================-->
-
-                <aside class="curriculum-panel">
-
-                    <div class="curriculum-card">
-
-                        <div class="curriculum-title">
-
-                            <i class="fa-solid fa-graduation-cap"></i>
-
-                            <h3>
-
-                                Información Curricular
-
-                            </h3>
-
-                        </div>
-
-                        <div class="curriculum-info">
-
-                            <div class="info-item">
-
-                                <span>
-
-                                    Curso
-
-                                </span>
-
-                                <strong id="infoCourse">
-
-                                    —
-
-                                </strong>
-
-                            </div>
-
-                            <div class="info-item">
-
-                                <span>
-
-                                    Asignatura
-
-                                </span>
-
-                                <strong id="infoSubject">
-
-                                    —
-
-                                </strong>
-
-                            </div>
-
-                            <div class="info-item">
-
-                                <span>
-
-                                    Unidad
-
-                                </span>
-
-                                <strong id="infoUnit">
-
-                                    —
-
-                                </strong>
-
-                            </div>
-
-                            <div class="info-item">
-
-                                <span>
-
-                                    OA Seleccionados
-
-                                </span>
-
-                                <strong id="infoOA">
-
-                                    0
-
-                                </strong>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <div class="curriculum-card">
-
-                        <div class="curriculum-title">
-
-                            <i class="fa-solid fa-lightbulb"></i>
-
-                            <h3>
-
-                                AulaMind IA
-
-                            </h3>
-
-                        </div>
-
-                        <p>
-
-                            AulaMind utilizará los Objetivos de
-                            Aprendizaje seleccionados para generar una
-                            planificación completamente alineada con las
-                            Bases Curriculares del MINEDUC.
-
-                        </p>
-
-                        <ul class="feature-list">
-
-                            <li>
-
-                                <i class="fa-solid fa-check"></i>
-
-                                Objetivos oficiales.
-
-                            </li>
-
-                            <li>
-
-                                <i class="fa-solid fa-check"></i>
-
-                                Inicio - Desarrollo - Cierre.
-
-                            </li>
-
-                            <li>
-
-                                <i class="fa-solid fa-check"></i>
-
-                                Evaluación.
-
-                            </li>
-
-                            <li>
-
-                                <i class="fa-solid fa-check"></i>
-
-                                Recursos.
-
-                            </li>
-
-                            <li>
-
-                                <i class="fa-solid fa-check"></i>
-
-                                Adecuaciones.
-
-                            </li>
-
-                        </ul>
-
-                    </div>
-
-                </aside>
                                 <!--======================================================
                 CONFIGURACIÓN DE LA PLANIFICACIÓN
                 =======================================================-->
@@ -575,13 +381,13 @@
 
                             <h2>
 
-                                Configuración de la Planificación
+                                Configuración de la Clase
 
                             </h2>
 
                             <p>
 
-                                Complete la información que utilizará AulaMind IA para construir la planificación pedagógica.
+                                Complete la información que utilizará AulaMind IA para construir la preparación de clase.
 
                             </p>
 
@@ -594,6 +400,74 @@
                         <!--==================================================
                         TEMA
                         ==================================================-->
+
+                        <!--==================================
+                        MODALIDAD (v3.5 - Capa 2)
+                        ==================================-->
+
+                        {# v3.8.5: selector Tipo de Clase eliminado.
+                           La preparacion de clase siempre genera en
+                           modalidad diaria (clase a clase), valor fijo
+                           oculto para el backend. #}
+                        <input
+                            type="hidden"
+                            id="modalidad_plan"
+                            name="modalidad_plan"
+                            value="diaria">
+
+                        <!--==================================
+                        FECHAS (solo ANUAL)
+                        ==================================-->
+
+                        <div
+                            class="form-group"
+                            id="group-fechas"
+                            style="display: none;">
+
+                            <label for="fecha_inicio">
+
+                                Fechas del Año Escolar
+
+                            </label>
+
+                            <input
+                                type="date"
+                                id="fecha_inicio"
+                                name="fecha_inicio"
+                                class="form-control"
+                                title="Inicio">
+
+                            <input
+                                type="date"
+                                id="fecha_termino"
+                                name="fecha_termino"
+                                class="form-control"
+                                title="Término">
+
+                        </div>
+
+                        <!--==================================
+                        MES (solo MENSUAL)
+                        ==================================-->
+
+                        <div
+                            class="form-group"
+                            id="group-mes"
+                            style="display: none;">
+
+                            <label for="mes">
+
+                                Mes a Planificar
+
+                            </label>
+
+                            <input
+                                type="month"
+                                id="mes"
+                                name="mes"
+                                class="form-control">
+
+                        </div>
 
                         <div class="form-group full">
 
@@ -773,7 +647,7 @@
 
                         <i class="fa-solid fa-wand-magic-sparkles"></i>
 
-                        Generar Planificación IA
+                        Generar Preparación de Clase
 
                     </button>
 
@@ -848,7 +722,7 @@
 
                             <h2>
 
-                                Planificación Generada por AulaMind IA
+                                Clases Generada por AulaMind IA
 
                             </h2>
 
@@ -895,7 +769,7 @@
 
                                 <strong>
 
-                                    Generar Planificación IA
+                                    Generar Preparación de Clase
 
                                 </strong>
 
@@ -926,7 +800,7 @@
 
                 <h3>
 
-                    Generando tu planificación...
+                    Generando tu clase...
 
                 </h3>
 
@@ -1050,8 +924,39 @@ LIBRERÍAS
 PLANNING ENGINE
 ===========================================================-->
 
-<script src="{{ url_for('static', filename='js/planning.js', v=config.APP_VERSION) }}"></script>
-
+    <!-- PARCE DEFINITIVO: corrige nombres asignaturas antes de que planning.js los use -->
+    <script>
+    (function(){
+        const originalFetch = window.fetch;
+        window.fetch = function() {
+            return originalFetch.apply(this, arguments).then(function(response){
+                const url = arguments[0];
+                if(typeof url === 'string' && url.includes('/api/curriculum/subjects/')){
+                    const clone = response.clone();
+                    return clone.json().then(function(data){
+                        if(data.subjects){
+                            const curso = document.getElementById('course')?.value || '';
+                            const esBasico = /^[1-6]/.test(curso) && curso.includes('Básico');
+                            data.subjects = data.subjects.map(function(s){
+                                if(esBasico && s === 'Lenguaje y Literatura') return 'Lenguaje y Comunicación';
+                                if(s === 'Matemática') return 'Matemáticas';
+                                return s;
+                            });
+                        }
+                        return new Response(JSON.stringify(data), {
+                            status: response.status,
+                            statusText: response.statusText,
+                            headers: response.headers
+                        });
+                    });
+                }
+                return response;
+            });
+        };
+    })();
+    </script>
+    <!-- FIN PARCE -->
+<script src="{{ url_for('static', filename='js/planning-fix.js') }}?v=3.3.4-paywall"></script>
 <!--==========================================================
 SCRIPTS
 ===========================================================-->
@@ -1073,6 +978,47 @@ document.addEventListener("DOMContentLoaded", function(){
     console.log("OpenAI Ready");
 
     console.log("========================================");
+
+});
+
+</script>
+
+<!--==========================================================
+CAPA 2 — Mostrar/ocultar campos según modalidad elegida
+===========================================================-->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    var sel = document.getElementById("modalidad_plan");
+
+    if (!sel) {
+        return;
+    }
+
+    var gFechas = document.getElementById("group-fechas");
+    var gMes    = document.getElementById("group-mes");
+
+    function actualizar() {
+
+        var v = sel.value;
+
+        if (gFechas) {
+            gFechas.style.display =
+                (v === "anual") ? "" : "none";
+        }
+
+        if (gMes) {
+            gMes.style.display =
+                (v === "mensual") ? "" : "none";
+        }
+
+    }
+
+    sel.addEventListener("change", actualizar);
+
+    actualizar();
 
 });
 

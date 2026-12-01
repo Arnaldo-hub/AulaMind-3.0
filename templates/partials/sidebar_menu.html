@@ -1,6 +1,6 @@
 {# ... (comentario inicial) ... #}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/trial-paywall.css', v=config.APP_VERSION) }}">
-<script src="{{ url_for('static', filename='js/trial-paywall.js', v=config.APP_VERSION) }}" defer></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/trial-paywall.css', v='3.3.4-paywall') }}">
+<script src="{{ url_for('static', filename='js/trial-paywall.js', v='3.3.4-paywall') }}" defer></script>
 <nav class="sidebar-menu">
     <a href="{{ url_for('dashboard.home') }}"{% if active_menu == 'dashboard' %} class="active"{% endif %}><i class="fa-solid fa-house"></i><span>Panel Principal</span></a>
     {# v3.8: formato oficial MINEDUC (nuevo) + renombre del formato libre #}

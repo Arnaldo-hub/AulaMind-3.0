@@ -103,25 +103,19 @@ document.addEventListener("DOMContentLoaded", function() {
                 select.disabled = true;
                 return;
             }
-            var seenOptions = new Set();
             items.forEach(function(item) {
                 var opt = document.createElement("option");
                 if (typeof item === "object" && item !== null) {
                     if (item.code) {
-                        var description = item.description || "";
-                        opt.value = description ? item.code + " — " + description : item.code;
-                        opt.textContent = item.code;
-                        opt.title = description || item.code;
-                        opt.dataset.code = item.code;
-                        opt.dataset.description = description;
+                        opt.value = item.code;
+                        opt.textContent = item.code + " - " + (item.description || "");
+                        opt.title = item.description || item.code;
                     } else if (item.id) {
                         opt.value = item.id;
                         opt.textContent = item.name || item.id;
-                        opt.title = item.name || item.id;
                     } else if (item.name) {
                         opt.value = item.name;
                         opt.textContent = item.name;
-                        opt.title = item.name;
                     } else {
                         opt.value = JSON.stringify(item);
                         opt.textContent = item.name || item.id || JSON.stringify(item);
@@ -129,14 +123,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 } else {
                     opt.value = item;
                     opt.textContent = item;
-                    opt.title = String(item);
                 }
-
-                // Evita solamente duplicados exactos. No fusiona unidades
-                // con el mismo número pero distinto título u objetivos.
-                var optionKey = opt.value + "\n" + opt.textContent;
-                if (seenOptions.has(optionKey)) return;
-                seenOptions.add(optionKey);
                 select.appendChild(opt);
             });
             select.disabled = false;
@@ -145,28 +132,6 @@ document.addEventListener("DOMContentLoaded", function() {
             select.innerHTML = "<option value=\"\">Error cargando datos</option>";
             select.disabled = true;
         }
-    }
-
-    function clearDetail(detailId) {
-        var detail = document.getElementById(detailId);
-        if (!detail) return;
-        detail.replaceChildren();
-        detail.style.display = "none";
-    }
-
-    function clearUnitDetail() {
-        clearDetail("unidadDetalle");
-    }
-
-    function showUnitDetail(unitName) {
-        var detail = document.getElementById("unidadDetalle");
-        if (!detail) return;
-        if (!unitName) {
-            clearUnitDetail();
-            return;
-        }
-        detail.textContent = unitName;
-        detail.style.display = "block";
     }
 
     (async function() { 
@@ -182,8 +147,7 @@ document.addEventListener("DOMContentLoaded", function() {
             var objetivo = document.getElementById("objetivo");
             asignatura.innerHTML = "<option value=\"\">Selecciona una asignatura...</option>";
             unidad.innerHTML = "<option value=\"\">Selecciona una unidad...</option>";
-            objetivo.innerHTML = "<option value=\"\">Selecciona un OA/AE...</option>";
-            clearUnitDetail();
+            objetivo.innerHTML = "<option value=\"\">Selecciona un OA...</option>";
             asignatura.disabled = !course;
             unidad.disabled = true;
             objetivo.disabled = true;
@@ -200,8 +164,7 @@ document.addEventListener("DOMContentLoaded", function() {
             var unidad = document.getElementById("unidad");
             var objetivo = document.getElementById("objetivo");
             unidad.innerHTML = "<option value=\"\">Selecciona una unidad...</option>";
-            objetivo.innerHTML = "<option value=\"\">Selecciona un OA/AE...</option>";
-            clearUnitDetail();
+            objetivo.innerHTML = "<option value=\"\">Selecciona un OA...</option>";
             unidad.disabled = !subject;
             objetivo.disabled = true;
             if (!subject) return;
@@ -216,11 +179,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var subject = document.getElementById("asignatura").value;
             var unit = this.value;
             var objetivo = document.getElementById("objetivo");
-            objetivo.innerHTML = "<option value=\"\">Selecciona un OA/AE...</option>";
-            showUnitDetail(unit);
+            objetivo.innerHTML = "<option value=\"\">Selecciona un OA...</option>";
             objetivo.disabled = !unit;
             if (!unit) return;
-            await populateSelect(API_BASE + "/objectives/" + encodeURIComponent(course) + "/" + encodeURIComponent(subject) + "/" + encodeURIComponent(unit), "objetivo", "Selecciona un OA/AE...");
+            await populateSelect(API_BASE + "/objectives/" + encodeURIComponent(course) + "/" + encodeURIComponent(subject) + "/" + encodeURIComponent(unit), "objetivo", "Selecciona un OA...");
         });
     }
 
